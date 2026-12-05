@@ -1,8 +1,8 @@
 # AI 芯片地图
 
-本次公开来源扫描：**126 条规格记录**，其中 **92 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），2 条特殊 SRAM 架构，32 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
+本次公开来源扫描：**131 条规格记录**，其中 **97 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），2 条特殊 SRAM 架构，32 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
 
-核对日期：2026-11-28。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
+最近增量核对：2026-12-05（上次批量核对：2026-11-28）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
 
 - 门槛为 **AI 算力 ≥80 TOPS，且外部或统一内存峰值带宽 ≥128 GB/s**。矩阵算力也可按公开精度的 ≥80 TFLOPS 入选（同为每秒万亿次运算的数量级，不等于 INT8 TOPS）。原样保留精度、稀疏与量化口径；不能用 FP4 稀疏的数字和 INT8 稠密直接排名；不同 GPU、NPU 或 CPU 的峰值不相加凑门槛。
 - 带宽是十进制 GB/s。明确区分显存、片上 SRAM、DMA、PCIe、芯片互联和机架聚合。容量保留厂商 GB 或 GiB。带宽和算力必须对应同一 SKU 与范围；整卡多芯片合计可用于板卡对照，不视为单芯片共享内存。
@@ -17,7 +17,9 @@
 | Qualcomm Snapdragon X2 Elite（X2E-90/84） | 官方披露 | SoC；机型可得性分查 | LPDDR5X UMA | 152 | 85 TOPS NPU | [Qualcomm PC SKU 规格](https://www.qualcomm.com/laptops/products) |
 | Qualcomm Snapdragon X2 Elite（X2E-88/80/78） | 官方披露 | SoC；机型可得性分查 | LPDDR5X UMA | 152 | 80 TOPS NPU | [Qualcomm PC SKU 规格](https://www.qualcomm.com/laptops/products) |
 | Qualcomm Snapdragon X2 Plus（X2P-64/42） | 官方披露 | SoC；机型可得性分查 | LPDDR5X UMA | 152 | 80 TOPS NPU | [Qualcomm PC SKU 规格](https://www.qualcomm.com/laptops/products) |
-| NVIDIA GB10（DGX Spark） | 已发布 | SoC 封装；UMA 非节点互联 | 128 GB LPDDR5X | 273 | 1000 TFLOPS FP4 稀疏 | [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) |
+| NVIDIA GB10（DGX Spark） | 已发布 | SoC 封装；UMA 非节点互联 | 64 GB（OEM）／128 GB LPDDR5X | 273 | 1000 TFLOPS FP4 稀疏 | [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) |
+| NVIDIA RTX Spark N1X（ASUS ProArt GR1X） | 已发布 | 单 SoC；6,144 CUDA 核；UMA | 64／128 GB LPDDR5X-9400 | 300（标称） | 1000 TFLOPS FP4（厂商峰值，稀疏口径未标明） | [ASUS GR1X](https://www.asus.com/us/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/) |
+| NVIDIA RTX Spark N1X（Lenovo Pro 9n／Yoga Pro 9n，32 GB） | 已发布 | 单 SoC；5,120 CUDA 核；83SS000BUS／83SR0006FR | 32 GB LPDDR5X-9400 | 300.8（256-bit 理论值） | 827 TFLOPS AI（NVIDIA）；FP4 口径见第三方，稀疏未确认 | [Lenovo PSREF](https://psref.lenovo.com/Detail/Lenovo_Pro_9_15N1X11?M=83SS000BUS) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/) · [Digit 精度口径](https://www.digit.in/features/laptops/nvidia-rtx-spark-pcs-launch-in-india-from-rs-299399-with-up-to-128-gb-of-unified-memory.html) |
 | NVIDIA Jetson Thor T5000 | 已发布 | 单模组 | 128 GB LPDDR5X | 273 | 1035 TFLOPS FP4 稠密；2070 稀疏 | [NVIDIA Thor 规格](https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/) |
 | NVIDIA Jetson Thor T4000 | 已发布 | 单模组 | 64 GB LPDDR5X | 273 | 600 TFLOPS FP4 稠密；1200 稀疏 | [NVIDIA Thor 规格](https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/) |
 | NVIDIA Jetson AGX Orin 64GB | 已发布 | 单模组 | 64 GB LPDDR5 | 204.8 | 275 AI TOPS（官方档位） | [NVIDIA Jetson 模块对照](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/) |
@@ -57,6 +59,8 @@
 
 | 型号 | 阶段 | 计量范围 | 内存容量／类型 | 带宽（GB/s） | 峰值 AI 算力 | 一手来源 |
 | --- | --- | --- | --- | ---: | --- | --- |
+| Intel GPU D270（Crescent Island） | 官方披露／样品阶段 | Intel 自有单卡；350 W 上限；合作方容量上限单独看 | 160 GB LPDDR5X | 1500 | 1300 TFLOPS FP8（厂商峰值） | [Intel D 系列规格](https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html) · [样品与实验配置](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html) |
+| Axelera Titania | 官方路线图；目标 2027 H2 生产 | 双 chiplet、单 SiP；400 W 目标 | 128 GB LPDDR6 | 2458（设计值） | 2500 TFLOPS FP8（设计值） | [Axelera Titania](https://axelera.ai/ai-accelerators/aipu/titania) |
 | NVIDIA A100 80GB SXM | 已发布 | 单 GPU 模组；非 PCIe 版 | 80 GB HBM2e | 2039 | 624 TOPS INT8 稠密 | [NVIDIA A100](https://www.nvidia.com/en-us/data-center/a100/) |
 | NVIDIA A40 | 已发布 | 单卡 | 48 GB GDDR6 | 696 | 299.3 TOPS INT8 稠密 | [NVIDIA A40 规格书](https://images.nvidia.com/content/Solutions/data-center/a40/nvidia-a40-datasheet.pdf) |
 | NVIDIA L4 | 已发布 | 单卡 | 24 GB GDDR6 | 300 | 485 TOPS INT8 稀疏 | [NVIDIA L4](https://www.nvidia.com/en-us/data-center/l4/) · [NVIDIA L4 架构白皮书](https://images.nvidia.com/aem-dam/Solutions/Data-Center/l4/nvidia-ada-gpu-architecture-whitepaper-V2.02.pdf) |
@@ -88,6 +92,7 @@
 
 | 型号 | 阶段 | 计量范围 | 内存容量／类型 | 带宽（GB/s） | 峰值 AI 算力 | 一手来源 |
 | --- | --- | --- | --- | ---: | --- | --- |
+| DEEPX DX-M2 | 已披露流片；目标 2027 Q2 评估样品 | 单 SoC；三星 SF2P；约 5 W 为芯片口径 | 最高 96 GB LPDDR5X | 153.6（设计值；公告约 150） | 80 TOPS（目标，精度与稀疏未披露） | [流片公告](https://newsroom.deepx.ai/insights/dx-m2-tape-out-samsung-2nm) · [DX-M2 产品页](https://deepx.ai/products/dx-m2/) |
 | 华为 Atlas 300I Duo | 已发布 | 双芯片板卡合计，不是统一池 | 48 / 96 GB LPDDR4X | 408 | 280 TOPS INT8（整卡） | [华为 Atlas 300I Duo](https://e.huawei.com/cn/products/computing/ascend/atlas-300i-duo) |
 | 华为 Atlas 300I A2 32 GB | 已发布 | 单卡；两容量共用产品级算力栏 | 32 GB ECC（诊断资料归为 HBM） | 800 | 560 TOPS INT8；280 TFLOPS FP16 | [华为 Atlas 300I A2](https://e.huawei.com/cn/products/computing/ascend/atlas-300i-a2) |
 | 寒武纪 MLU370-X4 | 已发布 | 单卡 | 24 GB LPDDR5 | 307.2 | 256 TOPS INT8 | [寒武纪 MLU370-X4](https://cambricon.com/index.php?a=lists&c=index&catid=371&m=content) |
@@ -168,6 +173,8 @@
 
 ## 本轮口径说明
 
+- **12 月 5 日增量**：RTX Spark N1X 与 DGX Spark GB10 分列；统一内存容量不是 CUDA 分配上限。[NVIDIA Windows UMA 指南](https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/uma/umacuda.html)区分专用区和共享区；[Ubuntu 概念镜像](https://ubuntu.com/blog/ubuntu-on-nvidia-rtx-spark)不作量产支持或性能证据。D270 合作方宣称最高 480 GB，不套给 Intel 自有 160 GB SKU。Titania 不把 AX8 整机聚合带宽当成单封装数据。DX-M2 不把基础型号的 80 TOPS 套给 M2M 或 Pro。
+
 - **双芯板卡**：SC11 的 SG-Link 是跨卡连接，不是 1.1 TB/s 板载 DRAM；同一张卡也有两个 DDR 配置域。Atlas 350 的 UB 公布值为每卡双向 424 GB/s（2 卡）/ 318 GB/s（4 卡全互联），不属于显存带宽，也不能套给 Atlas 150、全部 950PR 或 A5。一卡多芯的部署对照见 [[大模型推理性能与成本基线]]。
 - **分层内存**：DGX Station 的 748 GB 是两级可寻址容量，并非 748 GB 都有 HBM 带宽。表采用 NVIDIA 详细规格的 LPDDR5X 396 GB/s；[开发指南简介](https://docs.nvidia.com/dgx/dgx-station-development-guide/latest/Intro.html) 写 384 GB/s，[旧公告](https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Launches-AI-First-DGX-Personal-Computing-Systems-With-Global-Computer-Makers/default.aspx) 曾写 784 GB。分别保留，不能把数值拼为同一配置。
 - **标称与交付**：Bertha 500 的 128 GiB 来自版本化 SDK；[11 月生产配置报道](https://www.thelec.net/news/articleView.html?idxno=15561) 提到 192 GB，256 GB 是产品页上限。已演示和量产计划都不是库存、报价或延迟验证。Apple 算力继续待核，不从其他 SKU 借值。
@@ -175,6 +182,6 @@
 ## 下轮优先补查
 
 1. 国产卡：昇腾 910B/C、950 各板型、昆仑芯 M100／M300、沐曦 C550/C600、寒武纪后续产品、燧原、壁仞、天数智芯、海光 DCU、芯原以外的推理加速器。优先找产品规格、开发文档、公开披露或送样公告；媒体只作为查找线索。
-2. 国际路线图与新入场：NVIDIA Rubin Ultra、AMD MI450X/MI500、Intel Crescent Island、AWS Trainium 后续、Meta MTIA、Google TPU 新档位、d-Matrix、SambaNova、日韩与欧洲厂商。核对披露、样品、部署、商业可用性，不从预期时间推定量产。
+2. 国际路线图与新入场：NVIDIA Rubin Ultra、AMD MI450X/MI500、Intel D270 合作方容量档位、AWS Trainium 后续、Meta MTIA、Google TPU 新档位、d-Matrix、SambaNova、日韩与欧洲厂商。核对披露、样品、部署、商业可用性，不从预期时间推定量产。
 3. 端侧与现货补齐：Apple 各 SoC 的可追溯 AI 峰值、Intel/AMD/OEM 的实际内存位宽及通道、GeForce/Radeon/Arc 旧款和移动档、机器人模组、独立 NPU。淘汰项用硬证据说明原因，不因没有披露而标成不达标。
 4. 待补字段：板卡功耗、标准接口与规模、软件栈及端到端实测；不以规格值直接推断 LLM 吞吐或成本。
