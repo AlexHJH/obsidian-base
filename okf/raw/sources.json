@@ -1,0 +1,236 @@
+[
+  {
+    "path": "chip-map/AI 芯片地图.md",
+    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
+    "sha256_current": "2877000d7d148dad6c844fd2b5b2bb1785574bc908beb39d2118cdbd1a8fab7d",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
+  },
+  {
+    "path": "inbox/2026-11-25-AI编译器-Triton390-删block-pointer与后端插件化.md",
+    "revision": "1b65415f47ddddbac3e795b6dcde5c10488d0803",
+    "sha256_current": "00c5483685d86903c88866e1cf452b261d107e6e7c4973ebb602aba9e08f3b99",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/1b65415f47ddddbac3e795b6dcde5c10488d0803/inbox/2026-11-25-AI%E7%BC%96%E8%AF%91%E5%99%A8-Triton390-%E5%88%A0block-pointer%E4%B8%8E%E5%90%8E%E7%AB%AF%E6%8F%92%E4%BB%B6%E5%8C%96.md"
+  },
+  {
+    "path": "inbox/2026-11-25-AI芯片-TPU8tx与8iMax双die.md",
+    "revision": "3d9033efc76265ce0965585e1a3029ec6ba990a8",
+    "sha256_current": "67030c10f8e0d1daa889a6ffe1d9cb760f0f69fa26a04b83b7a33dc93c724c75",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/3d9033efc76265ce0965585e1a3029ec6ba990a8/inbox/2026-11-25-AI%E8%8A%AF%E7%89%87-TPU8tx%E4%B8%8E8iMax%E5%8F%8Cdie.md"
+  },
+  {
+    "path": "inbox/2026-11-25-HBF-NAND2027转向过剩.md",
+    "revision": "3d9033efc76265ce0965585e1a3029ec6ba990a8",
+    "sha256_current": "967b48546d15a66097b002ababb603d031ac78c53a93a16045695de8df265867",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/3d9033efc76265ce0965585e1a3029ec6ba990a8/inbox/2026-11-25-HBF-NAND2027%E8%BD%AC%E5%90%91%E8%BF%87%E5%89%A9.md"
+  },
+  {
+    "path": "inbox/2026-11-25-MLX-0325-NAX矩阵化量化内核.md",
+    "revision": "1b65415f47ddddbac3e795b6dcde5c10488d0803",
+    "sha256_current": "2c86bb51602f598cd7a0e5d4ee06fd419bc0ef627a0ae36930aaae26206cce23",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/1b65415f47ddddbac3e795b6dcde5c10488d0803/inbox/2026-11-25-MLX-0325-NAX%E7%9F%A9%E9%98%B5%E5%8C%96%E9%87%8F%E5%8C%96%E5%86%85%E6%A0%B8.md"
+  },
+  {
+    "path": "inbox/2026-11-26-MLSys-LLM42选择性确定性.md",
+    "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
+    "sha256_current": "0168ffb314561596687d2a987883ae1a5bf7215e5fb313b97701ad60eb157c6a",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/inbox/2026-11-26-MLSys-LLM42%E9%80%89%E6%8B%A9%E6%80%A7%E7%A1%AE%E5%AE%9A%E6%80%A7.md"
+  },
+  {
+    "path": "inbox/2026-11-26-MLSys-LMTracer图内探针.md",
+    "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
+    "sha256_current": "ff0d8490d3263504651cbfad9c48fe392f342fa3d970c3c9e19f1fd34f0cda2e",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/inbox/2026-11-26-MLSys-LMTracer%E5%9B%BE%E5%86%85%E6%8E%A2%E9%92%88.md"
+  },
+  {
+    "path": "inbox/2026-11-26-NVIDIA-CUTLASS49-Rubin低延迟与TMA有效性上报.md",
+    "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
+    "sha256_current": "7f86bd86552ace69d8bb8e4653eed818295166053f8b2b5fe1f48296c066a59b",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/inbox/2026-11-26-NVIDIA-CUTLASS49-Rubin%E4%BD%8E%E5%BB%B6%E8%BF%9F%E4%B8%8ETMA%E6%9C%89%E6%95%88%E6%80%A7%E4%B8%8A%E6%8A%A5.md"
+  },
+  {
+    "path": "inbox/2026-11-26-NVIDIA-SASS屏障豁免与warp优先级.md",
+    "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
+    "sha256_current": "4846cca5fd71e14b230855c2bc171f89f4bfe723ff29d0d8e1e3be46a487c7d3",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/inbox/2026-11-26-NVIDIA-SASS%E5%B1%8F%E9%9A%9C%E8%B1%81%E5%85%8D%E4%B8%8Ewarp%E4%BC%98%E5%85%88%E7%BA%A7.md"
+  },
+  {
+    "path": "inbox/2026-11-26-量化-单因子风控失灵与因子共振.md",
+    "revision": "98f86270bc240b3c3521a6b9a4f65f8091bed51f",
+    "sha256_current": "fafacaae42c88dc8bf122a7a82fb7697bc10dd6b838b22264423dede93adf2d8",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/98f86270bc240b3c3521a6b9a4f65f8091bed51f/inbox/2026-11-26-%E9%87%8F%E5%8C%96-%E5%8D%95%E5%9B%A0%E5%AD%90%E9%A3%8E%E6%8E%A7%E5%A4%B1%E7%81%B5%E4%B8%8E%E5%9B%A0%E5%AD%90%E5%85%B1%E6%8C%AF.md"
+  },
+  {
+    "path": "inbox/2026-11-26-量化-大模型自主挖因子.md",
+    "revision": "98f86270bc240b3c3521a6b9a4f65f8091bed51f",
+    "sha256_current": "84b9c4a1e521432c0058f750e0cad724d0b90a05e129809c55139235b5c5e7bc",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/98f86270bc240b3c3521a6b9a4f65f8091bed51f/inbox/2026-11-26-%E9%87%8F%E5%8C%96-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%87%AA%E4%B8%BB%E6%8C%96%E5%9B%A0%E5%AD%90.md"
+  },
+  {
+    "path": "inbox/2026-11-27-AI芯片-谷歌TPU拆开设计与HBM直采.md",
+    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
+    "sha256_current": "b43718e2e40b91d96fc0051ad12b5fd58a7343c1274ff57d152de68ed3bf024c",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/inbox/2026-11-27-AI%E8%8A%AF%E7%89%87-%E8%B0%B7%E6%AD%8CTPU%E6%8B%86%E5%BC%80%E8%AE%BE%E8%AE%A1%E4%B8%8EHBM%E7%9B%B4%E9%87%87.md"
+  },
+  {
+    "path": "inbox/2026-11-27-推理部署-SGLang-KV池越界跨租户泄漏.md",
+    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
+    "sha256_current": "f7aca0341ef9e30dfea2ad2edf42a4d36b57c78682f965042d7c04a1fc6d91eb",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/inbox/2026-11-27-%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2-SGLang-KV%E6%B1%A0%E8%B6%8A%E7%95%8C%E8%B7%A8%E7%A7%9F%E6%88%B7%E6%B3%84%E6%BC%8F.md"
+  },
+  {
+    "path": "inbox/2026-11-27-推理部署-vLLM034-默认值三重变更.md",
+    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
+    "sha256_current": "9be0273350466bd272b0a7e16c9ee1b8482d31151c91a59760bb22e5232db7dd",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/inbox/2026-11-27-%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2-vLLM034-%E9%BB%98%E8%AE%A4%E5%80%BC%E4%B8%89%E9%87%8D%E5%8F%98%E6%9B%B4.md"
+  },
+  {
+    "path": "notes/3D键合与钼材料深度调研.md",
+    "revision": "b92fe3f99c00d45e9839297c6c28471b02e3a647",
+    "sha256_current": "6a1e85330594b1ba7a2a83c231fe6beaaba05e74eabd6897603df2570675adf7",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/b92fe3f99c00d45e9839297c6c28471b02e3a647/notes/3D%E9%94%AE%E5%90%88%E4%B8%8E%E9%92%BC%E6%9D%90%E6%96%99%E6%B7%B1%E5%BA%A6%E8%B0%83%E7%A0%94.md"
+  },
+  {
+    "path": "notes/AI-Agent-2026格局.md",
+    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
+    "sha256_current": "63ee0317d62fff321877f1378d2c7161840e8eaac04e35a0f09221554b906d87",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/notes/AI-Agent-2026%E6%A0%BC%E5%B1%80.md"
+  },
+  {
+    "path": "notes/AI产业价值链转移.md",
+    "revision": "e87cca0889816c9332a84d2b4c471170f74a5bbb",
+    "sha256_current": "38e1a2cf4b6fcd3b201af74690d45805421f93894340cdda4c342ffb44afe4cf",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/e87cca0889816c9332a84d2b4c471170f74a5bbb/notes/AI%E4%BA%A7%E4%B8%9A%E4%BB%B7%E5%80%BC%E9%93%BE%E8%BD%AC%E7%A7%BB.md"
+  },
+  {
+    "path": "notes/AI编译器2026格局.md",
+    "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
+    "sha256_current": "5eb7a0874dba3f0e375065ccca2f1cb4a2556dc057e6016147765fb43ac5db18",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/notes/AI%E7%BC%96%E8%AF%91%E5%99%A82026%E6%A0%BC%E5%B1%80.md"
+  },
+  {
+    "path": "notes/AI芯片推理硬件2026全景.md",
+    "revision": "3d9033efc76265ce0965585e1a3029ec6ba990a8",
+    "sha256_current": "58c7f67049f4d8a8b3b6218b8d1ac924a3d2508187c3670d037fade112048d17",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/3d9033efc76265ce0965585e1a3029ec6ba990a8/notes/AI%E8%8A%AF%E7%89%87%E6%8E%A8%E7%90%86%E7%A1%AC%E4%BB%B62026%E5%85%A8%E6%99%AF.md"
+  },
+  {
+    "path": "notes/A股量化策略2026.md",
+    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
+    "sha256_current": "d20f6625cdbf748de2c9753916a7ce7a691f41b660a059739456a1f70ba0c5b9",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/notes/A%E8%82%A1%E9%87%8F%E5%8C%96%E7%AD%96%E7%95%A52026.md"
+  },
+  {
+    "path": "notes/HBF-NAND-AI推理内存2026.md",
+    "revision": "373ce2d6d4b18eba1eba1f94e677a2bbcd72aefd",
+    "sha256_current": "475933be0dde4e0e3d7493b18ebfe7f56647247c1a6827c237d7bfb9c1fb0d3f",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/373ce2d6d4b18eba1eba1f94e677a2bbcd72aefd/notes/HBF-NAND-AI%E6%8E%A8%E7%90%86%E5%86%85%E5%AD%982026.md"
+  },
+  {
+    "path": "notes/K1-K3上游变更与回归档案.md",
+    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
+    "sha256_current": "e95014cc7d4856be345516b13bff7e49923f83c9b5388c17416f48441f97144b",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/notes/K1-K3%E4%B8%8A%E6%B8%B8%E5%8F%98%E6%9B%B4%E4%B8%8E%E5%9B%9E%E5%BD%92%E6%A1%A3%E6%A1%88.md"
+  },
+  {
+    "path": "notes/MI355X推理优化案例.md",
+    "revision": "e87cca0889816c9332a84d2b4c471170f74a5bbb",
+    "sha256_current": "cd3dd07776b08f1c1933f031dd9782067d093292386ba4327d9c31de5199db96",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/e87cca0889816c9332a84d2b4c471170f74a5bbb/notes/MI355X%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96%E6%A1%88%E4%BE%8B.md"
+  },
+  {
+    "path": "notes/MLSys2026论文精选.md",
+    "revision": "a08afc9e0296d93d287fb4ca6360f351035a747b",
+    "sha256_current": "0a27e1a265ae64a1e1506265fd37e15b34a51a7306bb421ccab8f214623bbfcd",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a08afc9e0296d93d287fb4ca6360f351035a747b/notes/MLSys2026%E8%AE%BA%E6%96%87%E7%B2%BE%E9%80%89.md"
+  },
+  {
+    "path": "notes/MLX生态2026.md",
+    "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
+    "sha256_current": "f6c5ebdb1bb48e9a91c645b8993241c19ffd8952c1ed0125a93a8aa765708010",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/notes/MLX%E7%94%9F%E6%80%812026.md"
+  },
+  {
+    "path": "notes/NVIDIA-Tensor-Core-TMA与AI指令体系.md",
+    "revision": "a08afc9e0296d93d287fb4ca6360f351035a747b",
+    "sha256_current": "6202db27bc8743cc61b2d16e09eb7529e7ce27f5a2991d87f746b32ae6a0f7e6",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a08afc9e0296d93d287fb4ca6360f351035a747b/notes/NVIDIA-Tensor-Core-TMA%E4%B8%8EAI%E6%8C%87%E4%BB%A4%E4%BD%93%E7%B3%BB.md"
+  },
+  {
+    "path": "notes/Nvidia-GPU微架构演进.md",
+    "revision": "e87cca0889816c9332a84d2b4c471170f74a5bbb",
+    "sha256_current": "dd012c16b6a5247fbe981be3e46283342dcdaefb0ccc6fcb8dda895ce8ec810f",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/e87cca0889816c9332a84d2b4c471170f74a5bbb/notes/Nvidia-GPU%E5%BE%AE%E6%9E%B6%E6%9E%84%E6%BC%94%E8%BF%9B.md"
+  },
+  {
+    "path": "notes/RISC-V矩阵扩展两年进展-2024-2026.md",
+    "revision": "57533de2f921aabd1014dd7a77f20f649c34780a",
+    "sha256_current": "f17fafc3908451a77555b6d2c459704662bb8a04fbad79e0188b428d3d6eb080",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/57533de2f921aabd1014dd7a77f20f649c34780a/notes/RISC-V%E7%9F%A9%E9%98%B5%E6%89%A9%E5%B1%95%E4%B8%A4%E5%B9%B4%E8%BF%9B%E5%B1%95-2024-2026.md"
+  },
+  {
+    "path": "notes/sources/2026-10-25-NVIDIA-AI指令-一手来源与时间线.md",
+    "revision": "93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a",
+    "sha256_current": "5d07b1722ee877774de2681024b8d12680756af3deb6720cdd8c449041061bb1",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a/notes/sources/2026-10-25-NVIDIA-AI%E6%8C%87%E4%BB%A4-%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90%E4%B8%8E%E6%97%B6%E9%97%B4%E7%BA%BF.md"
+  },
+  {
+    "path": "notes/sources/2026-10-25-RISC-V矩阵扩展-一手来源与时间线.md",
+    "revision": "93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a",
+    "sha256_current": "72c2546dc9f484e2fef72ecb6c02404f8b6a76e6a054316c6fd1e66f79238954",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a/notes/sources/2026-10-25-RISC-V%E7%9F%A9%E9%98%B5%E6%89%A9%E5%B1%95-%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90%E4%B8%8E%E6%97%B6%E9%97%B4%E7%BA%BF.md"
+  },
+  {
+    "path": "notes/sources/2026-10-25-zartbot公开文章90条索引.json",
+    "revision": "93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a",
+    "sha256_current": "2e583f634ee05fa1a467e19a1d6ddf88d6a684c4ffa85abce83b3b021da7c022",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a/notes/sources/2026-10-25-zartbot%E5%85%AC%E5%BC%80%E6%96%87%E7%AB%A090%E6%9D%A1%E7%B4%A2%E5%BC%95.json"
+  },
+  {
+    "path": "notes/sources/2026-10-25-zartbot公开文章90条索引.md",
+    "revision": "93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a",
+    "sha256_current": "d5805ca769c95ace4ae5d30de0dc38c4f3b8dbcd123f6bd3835bac1277edee58",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a/notes/sources/2026-10-25-zartbot%E5%85%AC%E5%BC%80%E6%96%87%E7%AB%A090%E6%9D%A1%E7%B4%A2%E5%BC%95.md"
+  },
+  {
+    "path": "notes/zartbot文章阅读地图.md",
+    "revision": "6aadbbab3ad919e627967978fb5afb981016be3b",
+    "sha256_current": "b192cb67686d0827d56aa4a4c52f586d4d78d62177b994f352d6397d2a21d8f5",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/6aadbbab3ad919e627967978fb5afb981016be3b/notes/zartbot%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E5%9C%B0%E5%9B%BE.md"
+  },
+  {
+    "path": "notes/低精度量化格式与硬件实现.md",
+    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
+    "sha256_current": "b37af4cd993fbfcbf2a35f8de052e39d3d89e38106a012b43f34a1216e3f500d",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/notes/%E4%BD%8E%E7%B2%BE%E5%BA%A6%E9%87%8F%E5%8C%96%E6%A0%BC%E5%BC%8F%E4%B8%8E%E7%A1%AC%E4%BB%B6%E5%AE%9E%E7%8E%B0.md"
+  },
+  {
+    "path": "notes/大模型推理性能与成本基线.md",
+    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
+    "sha256_current": "4de6c5bd0c751353fcfdbce70ff340a925fb92b56c3429248fd13dd2fb5ffabf",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/notes/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md"
+  },
+  {
+    "path": "notes/推理引擎格局-vLLM-SGLang.md",
+    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
+    "sha256_current": "3bf561f352b26358fef84faf79243512bf8d34d2d08550896a4fde332acfbf09",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/notes/%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E6%A0%BC%E5%B1%80-vLLM-SGLang.md"
+  },
+  {
+    "path": "notes/无人物流2026.md",
+    "revision": "b92fe3f99c00d45e9839297c6c28471b02e3a647",
+    "sha256_current": "c5c1367cf48cfcc389eec411c7d859371eb743f81782f49b996a7ab0f11fa2b0",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/b92fe3f99c00d45e9839297c6c28471b02e3a647/notes/%E6%97%A0%E4%BA%BA%E7%89%A9%E6%B5%812026.md"
+  },
+  {
+    "path": "notes/昇腾950-NPU架构白皮书精读.md",
+    "revision": "6071c3bd3d4da2b37389feaa88f7d089dde1fcbf",
+    "sha256_current": "bbd095ecaca79c71252395dc59e6b5242ec7bdd3fe7f6b1a57235658082946ff",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/6071c3bd3d4da2b37389feaa88f7d089dde1fcbf/notes/%E6%98%87%E8%85%BE950-NPU%E6%9E%B6%E6%9E%84%E7%99%BD%E7%9A%AE%E4%B9%A6%E7%B2%BE%E8%AF%BB.md"
+  },
+  {
+    "path": "notes/芯片架构与实测数据源.md",
+    "revision": "afc1f4e531e7876b5114504c8ede538b6126a201",
+    "sha256_current": "1a1de67008f149b16f2d1da05b9819741f197e8e148d6aecb6fa21838d4567d9",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/afc1f4e531e7876b5114504c8ede538b6126a201/notes/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md"
+  }
+]

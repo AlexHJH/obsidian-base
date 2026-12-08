@@ -1,0 +1,18 @@
+# 资料与来源
+
+- [Triton 3.9.0：删掉 block pointer，把「厂商后端」正式做成插件](2026-11-25-AI%E7%BC%96%E8%AF%91%E5%99%A8-Triton390-%E5%88%A0block-pointer%E4%B8%8E%E5%90%8E%E7%AB%AF%E6%8F%92%E4%BB%B6%E5%8C%96.md)
+- [TPU 8i Max 把两颗 die 塞进一个封装，TPU Sync 把 KV 分层到箱外](2026-11-25-AI%E8%8A%AF%E7%89%87-TPU8tx%E4%B8%8E8iMax%E5%8F%8Cdie.md)
+- [NAND 周期拐头：2027 转过剩，HBF 的 $/GB 论证要重算](2026-11-25-HBF-NAND2027%E8%BD%AC%E5%90%91%E8%BF%87%E5%89%A9.md)
+- [MLX 0.32.5：量化 matmul 全线搬上 M5 神经加速器（NAX），并暴露可用性查询](2026-11-25-MLX-0325-NAX%E7%9F%A9%E9%98%B5%E5%8C%96%E9%87%8F%E5%8C%96%E5%86%85%E6%A0%B8.md)
+- [LLM-42：把「确定性」做成按请求的调度属性，而不是全局关掉动态批处理](2026-11-26-MLSys-LLM42%E9%80%89%E6%8B%A9%E6%80%A7%E7%A1%AE%E5%AE%9A%E6%80%A7.md)
+- [LMTracer：把探针编成 GPU 执行图里的 trace 节点，生产 8 个月平均 0.9% 开销](2026-11-26-MLSys-LMTracer%E5%9B%BE%E5%86%85%E6%8E%A2%E9%92%88.md)
+- [CUTLASS 4.9（2026-11）：Rubin 补低延迟与 FP6，TMA 载荷有效性上报进 DSL](2026-11-26-NVIDIA-CUTLASS49-Rubin%E4%BD%8E%E5%BB%B6%E8%BF%9F%E4%B8%8ETMA%E6%9C%89%E6%95%88%E6%80%A7%E4%B8%8A%E6%8A%A5.md)
+- [SASS 里那个 nvcc 从不生成的控制位：屏障豁免 + 可编程 warp 优先级](2026-11-26-NVIDIA-SASS%E5%B1%8F%E9%9A%9C%E8%B1%81%E5%85%8D%E4%B8%8Ewarp%E4%BC%98%E5%85%88%E7%BA%A7.md)
+- [单因子暴露限额为什么会集体失灵：beta/动量单月 -6.4%，四因子相关系数升到 0.4](2026-11-26-%E9%87%8F%E5%8C%96-%E5%8D%95%E5%9B%A0%E5%AD%90%E9%A3%8E%E6%8E%A7%E5%A4%B1%E7%81%B5%E4%B8%8E%E5%9B%A0%E5%AD%90%E5%85%B1%E6%8C%AF.md)
+- [头部机构称大模型自主挖掘因子实盘 18 个月跑赢基准，与传统因子相关性 < 0.2](2026-11-26-%E9%87%8F%E5%8C%96-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%87%AA%E4%B8%BB%E6%8C%96%E5%9B%A0%E5%AD%90.md)
+- [谷歌把 TPU 的设计与 HBM 采购拆开：Compute die 自研、I/O 找联发科、内存自己买](2026-11-27-AI%E8%8A%AF%E7%89%87-%E8%B0%B7%E6%AD%8CTPU%E6%8B%86%E5%BC%80%E8%AE%BE%E8%AE%A1%E4%B8%8EHBM%E7%9B%B4%E9%87%87.md)
+- [KV 池小于上下文窗口：Cloudflare 的 GLM-5.3 把别人的请求吐给了 155 个用户](2026-11-27-%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2-SGLang-KV%E6%B1%A0%E8%B6%8A%E7%95%8C%E8%B7%A8%E7%A7%9F%E6%88%B7%E6%B3%84%E6%BC%8F.md)
+- [vLLM 0.34：KV cache 不再「按公式估」，改为启动后按剩余显存实测](2026-11-27-%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2-vLLM034-%E9%BB%98%E8%AE%A4%E5%80%BC%E4%B8%89%E9%87%8D%E5%8F%98%E6%9B%B4.md)
+- [NVIDIA AI 指令：一手来源、版本锚点与时间线](2026-10-25-NVIDIA-AI%E6%8C%87%E4%BB%A4-%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90%E4%B8%8E%E6%97%B6%E9%97%B4%E7%BA%BF.md)
+- [RISC-V 矩阵扩展：一手来源、版本与时间线](2026-10-25-RISC-V%E7%9F%A9%E9%98%B5%E6%89%A9%E5%B1%95-%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90%E4%B8%8E%E6%97%B6%E9%97%B4%E7%BA%BF.md)
+- [zartbot 公开文章90条索引](2026-10-25-zartbot%E5%85%AC%E5%BC%80%E6%96%87%E7%AB%A090%E6%9D%A1%E7%B4%A2%E5%BC%95.md)
