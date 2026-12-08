@@ -17,6 +17,12 @@
 - [[昇腾950-NPU架构白皮书精读]]：Cube/Vector、NDDMA、BufferID、STARS2.0 与 UB/CCU 数据流，区分白皮书规格、推论与未披露项。
 - [[zartbot文章阅读地图]]：15篇作者GitHub文章导读与90条公开索引，区分正文、片段、目录及转载归属。
 
+## 技术拓展专题
+
+- [[AI芯片内存与互联-LPDDR-GDDR-HBM到多卡多机]]：内存层次、物理拓扑、集合通信与公开 USB4 对照。
+- [[长上下文与推理运行时]]：GDN、MLA、稀疏注意力、KV 分层、P/D 与 MTP 的状态流转。
+- [[AI编译器-Tile编程模型与编译器]]：CuTe DSL、cuTile、PTO、Triton/TLE 与 RViSA 的布局、搬运、同步和调度。
+
 ## 来源档案（`notes/sources/`）
 
 > inbox 中超期的「一手来源 / 版本锚点 / 索引」类长档案不删除，移入本目录长期留存，供主笔记按 commit / 版本号复核。
