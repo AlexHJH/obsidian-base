@@ -102,10 +102,22 @@
     "resource": "https://github.com/AlexHJH/obsidian-base/blob/e87cca0889816c9332a84d2b4c471170f74a5bbb/notes/AI%E4%BA%A7%E4%B8%9A%E4%BB%B7%E5%80%BC%E9%93%BE%E8%BD%AC%E7%A7%BB.md"
   },
   {
+    "path": "notes/AI编译器-Tile编程模型与编译器.md",
+    "revision": "d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe",
+    "sha256_current": "a2e2a75d7cea212a5e5e0520e73614f379f0605caae288ea7fa54e7a4dd9dad3",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe/notes/AI%E7%BC%96%E8%AF%91%E5%99%A8-Tile%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E4%B8%8E%E7%BC%96%E8%AF%91%E5%99%A8.md"
+  },
+  {
     "path": "notes/AI编译器2026格局.md",
     "revision": "abffc482cfd35c0273afba33a7b29123e68336d4",
     "sha256_current": "5eb7a0874dba3f0e375065ccca2f1cb4a2556dc057e6016147765fb43ac5db18",
     "resource": "https://github.com/AlexHJH/obsidian-base/blob/abffc482cfd35c0273afba33a7b29123e68336d4/notes/AI%E7%BC%96%E8%AF%91%E5%99%A82026%E6%A0%BC%E5%B1%80.md"
+  },
+  {
+    "path": "notes/AI芯片内存与互联-LPDDR-GDDR-HBM到多卡多机.md",
+    "revision": "d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe",
+    "sha256_current": "fb2b335b9c76089aad587f211ec5cb0e6a5e9aee02abdfbe12f67a1ef60108eb",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe/notes/AI%E8%8A%AF%E7%89%87%E5%86%85%E5%AD%98%E4%B8%8E%E4%BA%92%E8%81%94-LPDDR-GDDR-HBM%E5%88%B0%E5%A4%9A%E5%8D%A1%E5%A4%9A%E6%9C%BA.md"
   },
   {
     "path": "notes/AI芯片推理硬件2026全景.md",
@@ -232,5 +244,11 @@
     "revision": "afc1f4e531e7876b5114504c8ede538b6126a201",
     "sha256_current": "1a1de67008f149b16f2d1da05b9819741f197e8e148d6aecb6fa21838d4567d9",
     "resource": "https://github.com/AlexHJH/obsidian-base/blob/afc1f4e531e7876b5114504c8ede538b6126a201/notes/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md"
+  },
+  {
+    "path": "notes/长上下文与推理运行时.md",
+    "revision": "d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe",
+    "sha256_current": "81a86f7786272f7590ca9a75d3e79cc24f98ef59988faedaf6692255571dbfbc",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe/notes/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md"
   }
 ]

@@ -36,6 +36,9 @@ sources:
 - id: note-10
   resource: /wiki/concepts/%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E6%A0%BC%E5%B1%80-vLLM-SGLang.md
   title: 推理引擎格局：vLLM vs SGLang
+- id: note-11
+  resource: /wiki/concepts/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md
+  title: 长上下文与推理运行时：状态、缓存与搬运
 generated:
   by: process:obsidian-okf-import
   at: '2026-12-08T06:30:00Z'
@@ -58,6 +61,7 @@ generated:
 - [MLSys 2026 论文精选](../concepts/MLSys2026%E8%AE%BA%E6%96%87%E7%B2%BE%E9%80%89.md)
 - [大模型推理性能与成本基线](../concepts/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md)
 - [推理引擎格局：vLLM vs SGLang](../concepts/%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E6%A0%BC%E5%B1%80-vLLM-SGLang.md)
+- [长上下文与推理运行时：状态、缓存与搬运](../concepts/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md)
 
 ## 资料与来源
 
