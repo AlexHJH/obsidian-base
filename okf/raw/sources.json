@@ -1,9 +1,9 @@
 [
   {
     "path": "chip-map/AI 芯片地图.md",
-    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
-    "sha256_current": "2877000d7d148dad6c844fd2b5b2bb1785574bc908beb39d2118cdbd1a8fab7d",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
+    "revision": "75b5b9253ddf3796de314859446f507f36e61d5d",
+    "sha256_current": "ab6ca82635992825c4abdc2eadddd8a4468fe9343b7f10b0fce6391a279d6932",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/75b5b9253ddf3796de314859446f507f36e61d5d/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
   },
   {
     "path": "inbox/2026-11-25-AI编译器-Triton390-删block-pointer与后端插件化.md",

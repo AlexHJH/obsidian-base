@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
+  "source": "https://github.com/AlexHJH/obsidian-base/blob/75b5b9253ddf3796de314859446f507f36e61d5d/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
   "documentation": "第一列为记录名称；cells 保留原表各列 Markdown 和各自口径，不重算门槛。不同分组列定义可能不同。",
   "rows": [
     {
@@ -384,6 +384,18 @@
         "608",
         "197 TOPS 稠密 INT8",
         "[Intel 规格](https://www.intel.com/content/www/us/en/products/sku/245796/intel-arc-pro-b65-graphics/specifications.html)"
+      ]
+    },
+    {
+      "section": "桌面 GPU 与工作站",
+      "cells": [
+        "Intel Arc Pro B65 Super（ASUS UGen-Arc-Pro-B65-Super-32G）",
+        "已发布；Intel 12 月 3 日发布",
+        "单卡；PCIe 5 ×16；华硕版 280 W；软件仍可能显示 B65",
+        "32 GB GDDR6（支持 ECC）",
+        "608",
+        "225 TOPS INT8（华硕披露；稀疏口径未标明）",
+        "[ASUS 板卡规格](https://www.asus.com/wa/motherboards-components/ai-accelerator/ugen/ugen-arc-pro-b65-super-32g/techspec/) · [Intel 发布](https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html) · [Intel 识别指南](https://www.intel.com/content/www/us/en/support/articles/000103639/graphics.html)"
       ]
     },
     {
@@ -780,6 +792,18 @@
         "153.6（设计值；公告约 150）",
         "80 TOPS（目标，精度与稀疏未披露）",
         "[流片公告](https://newsroom.deepx.ai/insights/dx-m2-tape-out-samsung-2nm) · [DX-M2 产品页](https://deepx.ai/products/dx-m2/)"
+      ]
+    },
+    {
+      "section": "中国及其他独立加速器",
+      "cells": [
+        "Axelera Europa（Edge 232p）",
+        "已发布；2026 年 9 月发布",
+        "单卡、1× Europa AIPU；PCIe 4 ×4；45 W 板卡",
+        "32 / 64 GB LPDDR5",
+        "200",
+        "629 TOPS INT8（厂商峰值；稀疏口径未标明）",
+        "[Axelera Edge 232p](https://store.axelera.ai/products/axelera-edge-232p) · [Europa 发布](https://axelera.ai/news/axelera-ai-launches-europa-delivers-physical-and-enterprise-ai-through-growing-partner-ecosystem-including-dell-and-supermicro)"
       ]
     },
     {
@@ -1356,6 +1380,42 @@
         "未核实达到 128 GB/s",
         "40 TOPS INT4",
         "[Hailo-10H 产品页](https://hailo.ai/products/ai-accelerators/hailo-10h-ai-accelerator/)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "AWS Trainium4",
+        "官方路线图；预计 2027 H2",
+        "下一代云芯片；独立 HBM 与 NeuronLink 分查",
+        "厂商称为 Trn3 的 2 倍；绝对值待核",
+        "厂商称 5 倍；同口径绝对值待核",
+        "厂商称 10 倍；支持 4-bit，绝对精度规格待核",
+        "[AWS 12 月回顾](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/) · [Amazon Science](https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "Google TPU 8i Max",
+        "官方披露；规格范围待核",
+        "双 8i die 单封装；非新单 die；8tx 复用 8t，不另计芯片",
+        "摘要列 384 GB HBM，容量计量范围待核",
+        "摘要列 17200；不套作单 die",
+        "官方称双倍于 8i；待核该封装明确精度峰值",
+        "[Google 产品披露](https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max) · [Google 11 月摘要](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "NVIDIA Rubin CPX",
+        "官方披露；原公告预计 2026 年底",
+        "单 die；非 Rubin HBM GPU；机架数字不反推",
+        "128 GB GDDR7",
+        "单 GPU 物理带宽待核；1.7 PB/s 是 NVL144 CPX 整柜",
+        "最高 30000 TFLOPS NVFP4（厂商峰值）",
+        "[NVIDIA 发布公告](https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Unveils-Rubin-CPX-A-New-Class-of-GPU-Designed-for-Massive-Context-Inference/default.aspx)"
       ]
     },
     {
