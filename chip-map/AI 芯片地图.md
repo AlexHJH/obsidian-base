@@ -1,8 +1,8 @@
 # AI 芯片地图
 
-本次公开来源扫描：**131 条规格记录**，其中 **97 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），2 条特殊 SRAM 架构，32 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
+本次公开来源扫描：**136 条规格记录**，其中 **99 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），2 条特殊 SRAM 架构，35 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
 
-最近增量核对：2026-12-05（上次批量核对：2026-11-28）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
+最近增量核对：2026-12-09（上次增量：2026-12-05）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
 
 - 门槛为 **AI 算力 ≥80 TOPS，且外部或统一内存峰值带宽 ≥128 GB/s**。矩阵算力也可按公开精度的 ≥80 TFLOPS 入选（同为每秒万亿次运算的数量级，不等于 INT8 TOPS）。原样保留精度、稀疏与量化口径；不能用 FP4 稀疏的数字和 INT8 稠密直接排名；不同 GPU、NPU 或 CPU 的峰值不相加凑门槛。
 - 带宽是十进制 GB/s。明确区分显存、片上 SRAM、DMA、PCIe、芯片互联和机架聚合。容量保留厂商 GB 或 GiB。带宽和算力必须对应同一 SKU 与范围；整卡多芯片合计可用于板卡对照，不视为单芯片共享内存。
@@ -50,6 +50,7 @@
 | NVIDIA GB300 Desktop Superchip（DGX Station） | Linux 有合作伙伴订购入口 | 工作站单模块；两级一致寻址；NVLink-C2C 900 GB/s 双向合计另列 | 252 GB HBM3e + 496 GB LPDDR5X（合计 748 GB） | 7100 HBM / 396 LPDDR5X；不相加 | 20000 TFLOPS FP4 稀疏 | [NVIDIA 详细规格](https://docs.nvidia.com/dgx/dgx-station-development-guide/latest/overview.html) · [NVIDIA 产品页](https://www.nvidia.com/en-us/products/workstations/dgx-station/) |
 | Intel Arc Pro B50 | 已发布 | 单卡；PCIe 5 ×8；70 W | 16 GB GDDR6 | 224 | 170 TOPS 稠密 INT8 | [Intel 规格](https://dgpu-docs.intel.com/overview/architecture/gpu-architecture.html) |
 | Intel Arc Pro B65 | 已发布 | 单卡；PCIe 5 ×16 | 32 GB GDDR6 | 608 | 197 TOPS 稠密 INT8 | [Intel 规格](https://www.intel.com/content/www/us/en/products/sku/245796/intel-arc-pro-b65-graphics/specifications.html) |
+| Intel Arc Pro B65 Super（ASUS UGen-Arc-Pro-B65-Super-32G） | 已发布；Intel 12 月 3 日发布 | 单卡；PCIe 5 ×16；华硕版 280 W；软件仍可能显示 B65 | 32 GB GDDR6（支持 ECC） | 608 | 225 TOPS INT8（华硕披露；稀疏口径未标明） | [ASUS 板卡规格](https://www.asus.com/wa/motherboards-components/ai-accelerator/ugen/ugen-arc-pro-b65-super-32g/techspec/) · [Intel 发布](https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html) · [Intel 识别指南](https://www.intel.com/content/www/us/en/support/articles/000103639/graphics.html) |
 | Intel Arc Pro B70 | 已发布 | 单卡；PCIe 5 ×16 | 32 GB GDDR6 | 608 | 367 TOPS 稠密 INT8 | [Intel 规格](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/datasheet-b70-gpu.pdf) |
 | AMD Radeon AI PRO R9600 | 已公布规格 | 单卡；主动散热；TBP 150 W | 32 GB GDDR6 | 640 | 199 TOPS 稠密 INT8 | [AMD 规格](https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9600.html) |
 | AMD Radeon AI PRO R9600D | 已公布规格 | 单卡；被动散热；TBP 150 W | 32 GB GDDR6 | 640 | 199 TOPS 稠密 INT8 | [AMD 规格](https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9600d.html) |
@@ -93,6 +94,7 @@
 | 型号 | 阶段 | 计量范围 | 内存容量／类型 | 带宽（GB/s） | 峰值 AI 算力 | 一手来源 |
 | --- | --- | --- | --- | ---: | --- | --- |
 | DEEPX DX-M2 | 已披露流片；目标 2027 Q2 评估样品 | 单 SoC；三星 SF2P；约 5 W 为芯片口径 | 最高 96 GB LPDDR5X | 153.6（设计值；公告约 150） | 80 TOPS（目标，精度与稀疏未披露） | [流片公告](https://newsroom.deepx.ai/insights/dx-m2-tape-out-samsung-2nm) · [DX-M2 产品页](https://deepx.ai/products/dx-m2/) |
+| Axelera Europa（Edge 232p） | 已发布；2026 年 9 月发布 | 单卡、1× Europa AIPU；PCIe 4 ×4；45 W 板卡 | 32 / 64 GB LPDDR5 | 200 | 629 TOPS INT8（厂商峰值；稀疏口径未标明） | [Axelera Edge 232p](https://store.axelera.ai/products/axelera-edge-232p) · [Europa 发布](https://axelera.ai/news/axelera-ai-launches-europa-delivers-physical-and-enterprise-ai-through-growing-partner-ecosystem-including-dell-and-supermicro) |
 | 华为 Atlas 300I Duo | 已发布 | 双芯片板卡合计，不是统一池 | 48 / 96 GB LPDDR4X | 408 | 280 TOPS INT8（整卡） | [华为 Atlas 300I Duo](https://e.huawei.com/cn/products/computing/ascend/atlas-300i-duo) |
 | 华为 Atlas 300I A2 32 GB | 已发布 | 单卡；两容量共用产品级算力栏 | 32 GB ECC（诊断资料归为 HBM） | 800 | 560 TOPS INT8；280 TFLOPS FP16 | [华为 Atlas 300I A2](https://e.huawei.com/cn/products/computing/ascend/atlas-300i-a2) |
 | 寒武纪 MLU370-X4 | 已发布 | 单卡 | 24 GB LPDDR5 | 307.2 | 256 TOPS INT8 | [寒武纪 MLU370-X4](https://cambricon.com/index.php?a=lists&c=index&catid=371&m=content) |
@@ -152,6 +154,9 @@
 | Qualcomm Dragonfly AI250 | Gen1 硅片验证；计划 2027 H1 送样 | HBC 133 TB/s 每卡有效值，不是 DRAM 物理带宽 | 厂商称 768 GB | 物理带宽待核 | 绝对算力待核 | [Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai250) · [2026-11-02 HBC 验证](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-validated-silicon-ai-inference) |
 | SambaNova SN40L | 待核 | 单 RDU 多层内存；不得合并带宽 | 64 GB HBM + 768 GB DDR + 520 MB SRAM | 未核到同口径分层带宽 | 厂商整机 BF16 数据不替代单芯片 | [SambaNova SN40L 规格](https://sambanova.ai/hubfs/SambaRack%20data%20sheet%20template%2007%2001%2025%20%281%29.pdf) |
 | Hailo-10H | 低于算力门槛 | 边缘模组，PCIe 不能当内存带宽 | LPDDR4/4X | 未核实达到 128 GB/s | 40 TOPS INT4 | [Hailo-10H 产品页](https://hailo.ai/products/ai-accelerators/hailo-10h-ai-accelerator/) |
+| AWS Trainium4 | 官方路线图；预计 2027 H2 | 下一代云芯片；独立 HBM 与 NeuronLink 分查 | 厂商称为 Trn3 的 2 倍；绝对值待核 | 厂商称 5 倍；同口径绝对值待核 | 厂商称 10 倍；支持 4-bit，绝对精度规格待核 | [AWS 12 月回顾](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/) · [Amazon Science](https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted) |
+| Google TPU 8i Max | 官方披露；规格范围待核 | 双 8i die 单封装；非新单 die；8tx 复用 8t，不另计芯片 | 摘要列 384 GB HBM，容量计量范围待核 | 摘要列 17200；不套作单 die | 官方称双倍于 8i；待核该封装明确精度峰值 | [Google 产品披露](https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max) · [Google 11 月摘要](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month) |
+| NVIDIA Rubin CPX | 官方披露；原公告预计 2026 年底 | 单 die；非 Rubin HBM GPU；机架数字不反推 | 128 GB GDDR7 | 单 GPU 物理带宽待核；1.7 PB/s 是 NVL144 CPX 整柜 | 最高 30000 TFLOPS NVFP4（厂商峰值） | [NVIDIA 发布公告](https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Unveils-Rubin-CPX-A-New-Class-of-GPU-Designed-for-Massive-Context-Inference/default.aspx) |
 | 昆仑芯 M100 | 待核 | 厂商称已公开展示 | 待核 | 待核 | 待核 | [百度 2026 Q3 官方披露](https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results) |
 | 沐曦 曦云 C550 | 待核 | OAM；最大 450 W；896 GB/s 为八卡 MetaXLink 口径 | 64 GB | 物理内存带宽待核 | 峰值待核 | [沐曦规格](https://www.metax-tech.com/prod.html?cid=107&id=35) |
 | 华为昇腾 950DT（ModelArts A5） | 云端配置披露 | 2026-10-21 A5 1D PoD；单封装 UMA | 96 GB | 最高 4000 | 该配置峰值待核；不继承 144 GB 路线值 | [华为云 A5 资源规格](https://support.huaweicloud.com/resmgmt-modelarts/resmgmt-a5_0002.html) |
@@ -172,6 +177,8 @@
 | 算能 SC5-3-H | 低于门槛；已发布 | 整卡；75 W；PCIe 3 ×8；已列 INT8 算力低于门槛 | 36 GB LPDDR4X | 192 | 52.8 TOPS INT8 | [算能 SC5 V1.0](https://sophon-file.sophon.cn/sophon-prod-s3/drive/21/11/19/10/%E6%99%BA%E7%AE%97%E5%8D%A1SC5%E7%B3%BB%E5%88%97%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5_V1.0.pdf) |
 
 ## 本轮口径说明
+
+- **12 月 9 日增量**：ASUS B65 Super 是 B65 的板卡变体，驱动仍可报 B65，认厂商型号及固件；280 W 是这块 ASUS 板的规格。Europa Edge 232p 的 200 GB/s 是卡上 LPDDR5；Server 250p 有四颗 Europa，不将四芯峰值视为统一内存。[SiPearl 公告](https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf#page=1)的 2027 年更广范围供应是 Rhea1＋Europa 服务器计划，不等于当前各地区卡库存。Trainium4、TPU 8i Max、Rubin CPX 不用相对值或整机指标补齐单芯片规格。
 
 - **12 月 5 日增量**：RTX Spark N1X 与 DGX Spark GB10 分列；统一内存容量不是 CUDA 分配上限。[NVIDIA Windows UMA 指南](https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/uma/umacuda.html)区分专用区和共享区；[Ubuntu 概念镜像](https://ubuntu.com/blog/ubuntu-on-nvidia-rtx-spark)不作量产支持或性能证据。D270 合作方宣称最高 480 GB，不套给 Intel 自有 160 GB SKU。Titania 不把 AX8 整机聚合带宽当成单封装数据。DX-M2 不把基础型号的 80 TOPS 套给 M2M 或 Pro。
 
