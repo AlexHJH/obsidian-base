@@ -22,3 +22,9 @@
 微软报告：三台各有 128 GB UMA 的 Ryzen AI Max 小主机，通过 40 Gb/s USB4 全互联，用 AMD 优化版 llama.cpp 跑 4-bit Qwen3-235B-A22B，生成约 18.5 tok/s。这是厂商实验室整套系统的结果。40 Gb/s 只折合 5 GB/s 的原始链路速率，不是实测 RDMA payload；三个 UMA 节点也不是一个统一地址域。原文未给这笔结果的高并发请求级 P95，不能从它推出单机吞吐或线性扩展。
 
 关联：[[AI 芯片地图]]、[[大模型推理性能与成本基线]]、[[长上下文与推理运行时]]。
+
+## 2026-12-12｜同引脚、同物理内存，仍可能是不同带宽
+
+- [Micron 车规 LPDDR6 送样](https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx) 给出 15 颗的参考计算：12.8 Gb/s/pin 的 LPDDR6 为约 2.05 TB/s，9.6 Gb/s/pin 的 LPDDR5X 为约 1.15 TB/s。按 [256/288 的 burst 有效载荷](https://in.micron.com/products/memory/lpddr-components/lpddr6)，数字与每颗 96 对 64 个数据引脚一致，这是推导而非封装披露。固定引脚数，用同一 9.6 基准，理论有效带宽增幅约 18.5%，不是约 80%。这是送样和参考规格，不是报价或应用带宽。
+- [GB10 专家分页实验](https://arxiv.org/html/2612.15161v1) 中，同一 LPDDR5X 上，GPU 读设备分配内存为 233 GB/s，读注册主内存为 168 GB/s；CPU 与 GPU 并行读合计 223–229 GB/s，不是两个峰值相加。60% 专家驻留时，次层预取使 SSD 读取量 19.2→28.1 GB/请求，但暴露等待 11.6→7.1 ms/生成 token、解码 27.9→30.0 tok/s；低至 25% 驻留时预取则无明显收益。这是单请求专家权重分页，不是 KV 分页或并发 SLA。
+- [NVIDIA PAIR](https://docs.nvidia.com/local-ai/nvpair/) 把请求分配给已有模型副本的节点，不把内存拼为一个模型域。其 [llama.cpp 管理方式](https://build.nvidia.com/rtx-spark/pair/app-setup) 文档列出空闲睡眠；副本 A/B 应拆开唤醒、排队、热 TTFT 和请求级 TPOT。

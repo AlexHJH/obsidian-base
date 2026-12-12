@@ -1,8 +1,8 @@
 # AI 芯片地图
 
-本次公开来源扫描：**136 条规格记录**，其中 **99 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），2 条特殊 SRAM 架构，35 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
+本次公开来源扫描：**139 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，35 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
 
-最近增量核对：2026-12-09（上次增量：2026-12-05）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
+最近增量核对：2026-12-12（上次增量：2026-12-09）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
 
 - 门槛为 **AI 算力 ≥80 TOPS，且外部或统一内存峰值带宽 ≥128 GB/s**。矩阵算力也可按公开精度的 ≥80 TFLOPS 入选（同为每秒万亿次运算的数量级，不等于 INT8 TOPS）。原样保留精度、稀疏与量化口径；不能用 FP4 稀疏的数字和 INT8 稠密直接排名；不同 GPU、NPU 或 CPU 的峰值不相加凑门槛。
 - 带宽是十进制 GB/s。明确区分显存、片上 SRAM、DMA、PCIe、芯片互联和机架聚合。容量保留厂商 GB 或 GiB。带宽和算力必须对应同一 SKU 与范围；整卡多芯片合计可用于板卡对照，不视为单芯片共享内存。
@@ -18,7 +18,7 @@
 | Qualcomm Snapdragon X2 Elite（X2E-88/80/78） | 官方披露 | SoC；机型可得性分查 | LPDDR5X UMA | 152 | 80 TOPS NPU | [Qualcomm PC SKU 规格](https://www.qualcomm.com/laptops/products) |
 | Qualcomm Snapdragon X2 Plus（X2P-64/42） | 官方披露 | SoC；机型可得性分查 | LPDDR5X UMA | 152 | 80 TOPS NPU | [Qualcomm PC SKU 规格](https://www.qualcomm.com/laptops/products) |
 | NVIDIA GB10（DGX Spark） | 已发布 | SoC 封装；UMA 非节点互联 | 64 GB（OEM）／128 GB LPDDR5X | 273 | 1000 TFLOPS FP4 稀疏 | [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) |
-| NVIDIA RTX Spark N1X（ASUS ProArt GR1X） | 已发布 | 单 SoC；6,144 CUDA 核；UMA | 64／128 GB LPDDR5X-9400 | 300（标称） | 1000 TFLOPS FP4（厂商峰值，稀疏口径未标明） | [ASUS GR1X](https://www.asus.com/us/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/) |
+| NVIDIA RTX Spark N1X（ASUS ProArt GR1X / MSI EdgeMesa X-005US） | 已发布 | 单 SoC；6,144 CUDA 核；UMA | ASUS 64／128 GB LPDDR5X-9400；MSI 128 GB LPDDR5X | 300（ASUS）／273（MSI） | 1000 TFLOPS FP4（厂商峰值，稀疏口径未标明） | [ASUS GR1X](https://www.asus.com/us/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/) · [MSI X-005US 规格](https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeMesa-N-AI-X-005US) |
 | NVIDIA RTX Spark N1X（Lenovo Pro 9n／Yoga Pro 9n，32 GB） | 已发布 | 单 SoC；5,120 CUDA 核；83SS000BUS／83SR0006FR | 32 GB LPDDR5X-9400 | 300.8（256-bit 理论值） | 827 TFLOPS AI（NVIDIA）；FP4 口径见第三方，稀疏未确认 | [Lenovo PSREF](https://psref.lenovo.com/Detail/Lenovo_Pro_9_15N1X11?M=83SS000BUS) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/) · [Digit 精度口径](https://www.digit.in/features/laptops/nvidia-rtx-spark-pcs-launch-in-india-from-rs-299399-with-up-to-128-gb-of-unified-memory.html) |
 | NVIDIA Jetson Thor T5000 | 已发布 | 单模组 | 128 GB LPDDR5X | 273 | 1035 TFLOPS FP4 稠密；2070 稀疏 | [NVIDIA Thor 规格](https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/) |
 | NVIDIA Jetson Thor T4000 | 已发布 | 单模组 | 64 GB LPDDR5X | 273 | 600 TFLOPS FP4 稠密；1200 稀疏 | [NVIDIA Thor 规格](https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/) |
@@ -99,9 +99,11 @@
 | 华为 Atlas 300I A2 32 GB | 已发布 | 单卡；两容量共用产品级算力栏 | 32 GB ECC（诊断资料归为 HBM） | 800 | 560 TOPS INT8；280 TFLOPS FP16 | [华为 Atlas 300I A2](https://e.huawei.com/cn/products/computing/ascend/atlas-300i-a2) |
 | 寒武纪 MLU370-X4 | 已发布 | 单卡 | 24 GB LPDDR5 | 307.2 | 256 TOPS INT8 | [寒武纪 MLU370-X4](https://cambricon.com/index.php?a=lists&c=index&catid=371&m=content) |
 | 摩尔线程 MTT S4000 | 已发布 | 单卡 | 48 GB GDDR6 | 768 | 200 TOPS INT8（规格书） | [摩尔线程 S4000](https://docs.mthreads.com/s4000/s4000-doc-online/product_specifications/) |
-| 摩尔线程 MTT S5000 | 厂商称已商用 | 单卡；卡间互联另计 | 80 GB 显存 | 1600 | 1000 TFLOPS AI 稠密（年报表述） | [摩尔线程年报](https://mt-website-prod.mthreads.com/uploaded/investor/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E6%91%98%E8%A6%81.pdf) |
+| 苏州睿芯 高光 D35（DFU-3500） | 厂商称已量产交付；授权渠道可询价 | 单 SoC 的 DFU 数据流加速器；不含 12 核 RISC-V CPU | 最高 128 GB LPDDR5；256-bit | 204.8 | 256 TOPS INT8 稀疏；32 TFLOPS FP16 | [睿芯 D35 规格](https://www.ri-core.cn/products/d35) · [厂商交付与演示](https://www.ri-core.cn/news/8) · [云汉芯城授权渠道](https://www.ickey.cn/media/329917.html) |
+| BOS Eagle-N B0（N1501） | 官方披露；目标 2027 年量产 | 单车载／边缘协处理器；UCIe 64 GB/s 每方向另计 | 96 GB LPDDR5X | 204 | 250 TOPS INT8 稠密 | [BOS 产品规格](https://www.bos-semi.com/product) · [SDK A0/B0 配置](https://developers.bos-semi.com/docs/Supported_NPU_SoCs/Eagle_N/) |
+| 摩尔线程 MTT S5000 | 公告披露单集群已交付 20,000 卡 | 单卡；卡间互联另计 | 80 GB 显存 | 1600 | 1000 TFLOPS AI 稠密（年报表述） | [摩尔线程年报](https://mt-website-prod.mthreads.com/uploaded/investor/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E6%91%98%E8%A6%81.pdf) · [2026-047 交付公告](https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF) |
 | 昆仑芯 R200 / R200-8F | 已发布 | 单卡；两 SKU 容量不同 | 16 / 32 GB GDDR6 | 512 | 256 TOPS INT8；128 TFLOPS FP16 | [昆仑芯 R200](https://www.kunlunxin.com/product/274.html) |
-| Furiosa RNGD | 已发布 | 单 PCIe 卡 | 48 GB HBM3 | 1500 | 512 TOPS INT8；512 TFLOPS FP8 | [Furiosa RNGD 规格](https://developer.furiosa.ai/v2026.1.0-rc2/en/overview/rngd.html) |
+| Furiosa RNGD | 已发布 | 单 PCIe 卡；180 W TDP（当前规格） | 48 GB HBM3 | 1500 | 512 TOPS INT8；512 TFLOPS FP8 | [Furiosa RNGD 规格](https://furiosa.ai/rngd#specifications) |
 | Rebellions Rebel100／REBEL-Quad | 官方披露 | 多 chiplet 加速卡；整卡规格 | 144 GB HBM3e | 4800 | 早期简报 2048 TFLOPS FP8／卡；与 [服务器页](https://rebellions.ai/rebellions-product/rebelserver/)口径有冲突，暂不作归一化比较 | [Rebellions REBEL-Quad](https://rebellions.ai/wp-content/uploads/2025/08/RebellionsREBEL-Quad_brochure_v1.1.pdf) |
 | Tenstorrent Blackhole p100a | 已发布 | 单卡 | 28 GB GDDR6 | 448 | 664 TFLOPS BLOCKFP8 | [Tenstorrent Blackhole](https://docs.tenstorrent.com/aibs/blackhole/index.html) |
 | Tenstorrent Blackhole p150a/b | 已发布 | 单卡；a/b 区分接口配置 | 32 GB GDDR6 | 512 | 664 TFLOPS BLOCKFP8 | [Tenstorrent Blackhole](https://docs.tenstorrent.com/aibs/blackhole/index.html) |
@@ -134,6 +136,7 @@
 | --- | --- | --- | --- | ---: | --- | --- |
 | Groq GroqChip LPU | 特殊架构 | 单芯片；片上 SRAM | 230 MB SRAM | 80000（SRAM） | 750 TOPS INT8 | [GroqChip 数据表](https://groq.com/wp-content/uploads/2024/08/GroqChip%E2%84%A2-Processor-Product-Brief-v1.7.pdf) |
 | Cerebras WSE-3 | 特殊架构 | 整片晶圆；片上 SRAM | 44 GB SRAM | 21000000（SRAM） | 125 PFLOPS 峰值 AI；精度口径核对 | [Cerebras WSE-3](https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine) |
+| AWS Trainium3SR 推理系统 | 云端限量预览；特殊 SRAM 对照 | Trainium3 预填充＋Trainium3SR 解码；系统聚合，不可除算单芯片 | 512 GB SRAM（系统） | 41000000（系统 SRAM） | 未披露可比单芯片矩阵峰值；不计入双门槛 | [AWS 架构公告](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) · [Trainium 首席架构师访谈](https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987) |
 
 
 ## 待核或低于双门槛
@@ -177,6 +180,10 @@
 | 算能 SC5-3-H | 低于门槛；已发布 | 整卡；75 W；PCIe 3 ×8；已列 INT8 算力低于门槛 | 36 GB LPDDR4X | 192 | 52.8 TOPS INT8 | [算能 SC5 V1.0](https://sophon-file.sophon.cn/sophon-prod-s3/drive/21/11/19/10/%E6%99%BA%E7%AE%97%E5%8D%A1SC5%E7%B3%BB%E5%88%97%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5_V1.0.pdf) |
 
 ## 本轮口径说明
+
+- **12 月 12 日增量**：Eagle-N A0 为 64 TOPS / 64 GB / 120 GB/s，不达标；B0 的 DRAM 与 UCIe 是两项指标。D35 已有授权分销，但未核实可现货容量规格或价目；本地 Qwen 9B 演示没有延迟和吞吐。S5000 公告是一个以训练为主的集群交付，安装和上电为客户反馈，不是推理验收或可购库存。
+- **同芯片不同整机规格**：MSI EdgeMesa X-005US 的标称统一带宽是 273 GB/s，不沿用 ASUS 的 300 GB/s。两者均为 6,144 核 N1X；MSI 不单计一条芯片记录，也不凭数字反推时钟。Dell DM1273 确认发布、具体带宽待核。Furiosa RNGD 当前卡 TDP 为 180 W，不将旧文档的 150 W 推定为另一个已证实的 SKU。
+- **未达或未取证**：MONAKA 的 [12 通道 DDR5-8800](https://global.fujitsu/ja-jp/technology/research/fujitsu-monaka) 给出系列理论上限 844.8 GB/s，具体 500 W SKU 的配套速率待核；不用双路服务器数字替代单颗。Maverick-2 的 [72 单元项目](https://www.cirrascale.com/press/cirrascale-nextsilicon-maverick-2) 尚待上线，公开 HPCG/GUPS 不是 AI 矩阵峰值。Trainium3SR 的带宽为系统级片上 SRAM，未计作外存达标。
 
 - **12 月 9 日增量**：ASUS B65 Super 是 B65 的板卡变体，驱动仍可报 B65，认厂商型号及固件；280 W 是这块 ASUS 板的规格。Europa Edge 232p 的 200 GB/s 是卡上 LPDDR5；Server 250p 有四颗 Europa，不将四芯峰值视为统一内存。[SiPearl 公告](https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf#page=1)的 2027 年更广范围供应是 Rhea1＋Europa 服务器计划，不等于当前各地区卡库存。Trainium4、TPU 8i Max、Rubin CPX 不用相对值或整机指标补齐单芯片规格。
 
