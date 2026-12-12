@@ -1,9 +1,9 @@
 [
   {
     "path": "chip-map/AI 芯片地图.md",
-    "revision": "75b5b9253ddf3796de314859446f507f36e61d5d",
-    "sha256_current": "ab6ca82635992825c4abdc2eadddd8a4468fe9343b7f10b0fce6391a279d6932",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/75b5b9253ddf3796de314859446f507f36e61d5d/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
+    "revision": "764f314f7819fb09cc950e701030beaf9e0f0ba0",
+    "sha256_current": "afdb9eaa6ce35948f251530cc3675e1050072783502f118dcc192211cde6a254",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
   },
   {
     "path": "inbox/2026-11-25-AI编译器-Triton390-删block-pointer与后端插件化.md",
@@ -115,9 +115,9 @@
   },
   {
     "path": "notes/AI芯片内存与互联-LPDDR-GDDR-HBM到多卡多机.md",
-    "revision": "d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe",
-    "sha256_current": "fb2b335b9c76089aad587f211ec5cb0e6a5e9aee02abdfbe12f67a1ef60108eb",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe/notes/AI%E8%8A%AF%E7%89%87%E5%86%85%E5%AD%98%E4%B8%8E%E4%BA%92%E8%81%94-LPDDR-GDDR-HBM%E5%88%B0%E5%A4%9A%E5%8D%A1%E5%A4%9A%E6%9C%BA.md"
+    "revision": "764f314f7819fb09cc950e701030beaf9e0f0ba0",
+    "sha256_current": "71e8e8c5eee779523af12380275a5a808f1b9cadf3b7af53c7ce74507d245674",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/notes/AI%E8%8A%AF%E7%89%87%E5%86%85%E5%AD%98%E4%B8%8E%E4%BA%92%E8%81%94-LPDDR-GDDR-HBM%E5%88%B0%E5%A4%9A%E5%8D%A1%E5%A4%9A%E6%9C%BA.md"
   },
   {
     "path": "notes/AI芯片推理硬件2026全景.md",
@@ -211,9 +211,9 @@
   },
   {
     "path": "notes/低精度量化格式与硬件实现.md",
-    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
-    "sha256_current": "b37af4cd993fbfcbf2a35f8de052e39d3d89e38106a012b43f34a1216e3f500d",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/notes/%E4%BD%8E%E7%B2%BE%E5%BA%A6%E9%87%8F%E5%8C%96%E6%A0%BC%E5%BC%8F%E4%B8%8E%E7%A1%AC%E4%BB%B6%E5%AE%9E%E7%8E%B0.md"
+    "revision": "764f314f7819fb09cc950e701030beaf9e0f0ba0",
+    "sha256_current": "269bce9c7dcff0d12a6bfd9282da6e9fdb365fbb7c5e27ddbdca8d08fe352e15",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/notes/%E4%BD%8E%E7%B2%BE%E5%BA%A6%E9%87%8F%E5%8C%96%E6%A0%BC%E5%BC%8F%E4%B8%8E%E7%A1%AC%E4%BB%B6%E5%AE%9E%E7%8E%B0.md"
   },
   {
     "path": "notes/大模型推理性能与成本基线.md",
@@ -247,8 +247,8 @@
   },
   {
     "path": "notes/长上下文与推理运行时.md",
-    "revision": "d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe",
-    "sha256_current": "81a86f7786272f7590ca9a75d3e79cc24f98ef59988faedaf6692255571dbfbc",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe/notes/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md"
+    "revision": "764f314f7819fb09cc950e701030beaf9e0f0ba0",
+    "sha256_current": "190282cf21d4f5679c6eb1a249f9b3baba0aeda8e5af12ff99d8410fd5e27f5b",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/notes/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md"
   }
 ]

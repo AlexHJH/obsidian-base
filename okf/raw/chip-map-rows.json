@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/AlexHJH/obsidian-base/blob/75b5b9253ddf3796de314859446f507f36e61d5d/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
+  "source": "https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
   "documentation": "第一列为记录名称；cells 保留原表各列 Markdown 和各自口径，不重算门槛。不同分组列定义可能不同。",
   "rows": [
     {
@@ -65,13 +65,13 @@
     {
       "section": "Mac、AI PC 与边缘",
       "cells": [
-        "NVIDIA RTX Spark N1X（ASUS ProArt GR1X）",
+        "NVIDIA RTX Spark N1X（ASUS ProArt GR1X / MSI EdgeMesa X-005US）",
         "已发布",
         "单 SoC；6,144 CUDA 核；UMA",
-        "64／128 GB LPDDR5X-9400",
-        "300（标称）",
+        "ASUS 64／128 GB LPDDR5X-9400；MSI 128 GB LPDDR5X",
+        "300（ASUS）／273（MSI）",
         "1000 TFLOPS FP4（厂商峰值，稀疏口径未标明）",
-        "[ASUS GR1X](https://www.asus.com/us/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/)"
+        "[ASUS GR1X](https://www.asus.com/us/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/) · [NVIDIA 规格](https://www.nvidia.com/en-sg/products/rtx-spark/specifications/) · [MSI X-005US 规格](https://us-store.msi.com/Desktops/Edge-AI-PCs/EdgeMesa-N-AI-X-005US)"
       ]
     },
     {
@@ -857,13 +857,37 @@
     {
       "section": "中国及其他独立加速器",
       "cells": [
+        "苏州睿芯 高光 D35（DFU-3500）",
+        "厂商称已量产交付；授权渠道可询价",
+        "单 SoC 的 DFU 数据流加速器；不含 12 核 RISC-V CPU",
+        "最高 128 GB LPDDR5；256-bit",
+        "204.8",
+        "256 TOPS INT8 稀疏；32 TFLOPS FP16",
+        "[睿芯 D35 规格](https://www.ri-core.cn/products/d35) · [厂商交付与演示](https://www.ri-core.cn/news/8) · [云汉芯城授权渠道](https://www.ickey.cn/media/329917.html)"
+      ]
+    },
+    {
+      "section": "中国及其他独立加速器",
+      "cells": [
+        "BOS Eagle-N B0（N1501）",
+        "官方披露；目标 2027 年量产",
+        "单车载／边缘协处理器；UCIe 64 GB/s 每方向另计",
+        "96 GB LPDDR5X",
+        "204",
+        "250 TOPS INT8 稠密",
+        "[BOS 产品规格](https://www.bos-semi.com/product) · [SDK A0/B0 配置](https://developers.bos-semi.com/docs/Supported_NPU_SoCs/Eagle_N/)"
+      ]
+    },
+    {
+      "section": "中国及其他独立加速器",
+      "cells": [
         "摩尔线程 MTT S5000",
-        "厂商称已商用",
+        "公告披露单集群已交付 20,000 卡",
         "单卡；卡间互联另计",
         "80 GB 显存",
         "1600",
         "1000 TFLOPS AI 稠密（年报表述）",
-        "[摩尔线程年报](https://mt-website-prod.mthreads.com/uploaded/investor/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E6%91%98%E8%A6%81.pdf)"
+        "[摩尔线程年报](https://mt-website-prod.mthreads.com/uploaded/investor/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E6%91%98%E8%A6%81.pdf) · [2026-047 交付公告](https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF)"
       ]
     },
     {
@@ -883,11 +907,11 @@
       "cells": [
         "Furiosa RNGD",
         "已发布",
-        "单 PCIe 卡",
+        "单 PCIe 卡；180 W TDP（当前规格）",
         "48 GB HBM3",
         "1500",
         "512 TOPS INT8；512 TFLOPS FP8",
-        "[Furiosa RNGD 规格](https://developer.furiosa.ai/v2026.1.0-rc2/en/overview/rngd.html)"
+        "[Furiosa RNGD 规格](https://furiosa.ai/rngd#specifications)"
       ]
     },
     {
@@ -1212,6 +1236,18 @@
         "21000000（SRAM）",
         "125 PFLOPS 峰值 AI；精度口径核对",
         "[Cerebras WSE-3](https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine)"
+      ]
+    },
+    {
+      "section": "特殊存储架构",
+      "cells": [
+        "AWS Trainium3SR 推理系统",
+        "云端限量预览；特殊 SRAM 对照",
+        "Trainium3 预填充＋Trainium3SR 解码；系统聚合，不可除算单芯片",
+        "512 GB SRAM（系统）",
+        "41000000（系统 SRAM）",
+        "未披露可比单芯片矩阵峰值；不计入双门槛",
+        "[AWS 架构公告](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) · [Trainium 首席架构师访谈](https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987)"
       ]
     },
     {
