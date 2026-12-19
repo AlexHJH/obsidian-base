@@ -1,9 +1,9 @@
 [
   {
     "path": "chip-map/AI 芯片地图.md",
-    "revision": "764f314f7819fb09cc950e701030beaf9e0f0ba0",
-    "sha256_current": "afdb9eaa6ce35948f251530cc3675e1050072783502f118dcc192211cde6a254",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
+    "revision": "48b969bb6c300c18a07908ab1e7ecf1fe341fa15",
+    "sha256_current": "40dacf5ce164022057bd3bad07f28dfa68321d191c606bec2602bfd0cd4c14db",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/48b969bb6c300c18a07908ab1e7ecf1fe341fa15/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
   },
   {
     "path": "inbox/2026-11-25-AI编译器-Triton390-删block-pointer与后端插件化.md",
@@ -139,9 +139,9 @@
   },
   {
     "path": "notes/K1-K3上游变更与回归档案.md",
-    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
-    "sha256_current": "e95014cc7d4856be345516b13bff7e49923f83c9b5388c17416f48441f97144b",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/notes/K1-K3%E4%B8%8A%E6%B8%B8%E5%8F%98%E6%9B%B4%E4%B8%8E%E5%9B%9E%E5%BD%92%E6%A1%A3%E6%A1%88.md"
+    "revision": "48b969bb6c300c18a07908ab1e7ecf1fe341fa15",
+    "sha256_current": "27446770d84ec8a0c57f0832096e497e01ee8536b2b42094196d2623b580b921",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/48b969bb6c300c18a07908ab1e7ecf1fe341fa15/notes/K1-K3%E4%B8%8A%E6%B8%B8%E5%8F%98%E6%9B%B4%E4%B8%8E%E5%9B%9E%E5%BD%92%E6%A1%A3%E6%A1%88.md"
   },
   {
     "path": "notes/MI355X推理优化案例.md",
@@ -217,9 +217,9 @@
   },
   {
     "path": "notes/大模型推理性能与成本基线.md",
-    "revision": "aac24a85d94ecd09ce1f691b9f38dc659c9c36c7",
-    "sha256_current": "4de6c5bd0c751353fcfdbce70ff340a925fb92b56c3429248fd13dd2fb5ffabf",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/aac24a85d94ecd09ce1f691b9f38dc659c9c36c7/notes/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md"
+    "revision": "48b969bb6c300c18a07908ab1e7ecf1fe341fa15",
+    "sha256_current": "528fd7659763e3b01370b4ae129336fae864b794bcfa7325538ce9a05832ea4a",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/48b969bb6c300c18a07908ab1e7ecf1fe341fa15/notes/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md"
   },
   {
     "path": "notes/推理引擎格局-vLLM-SGLang.md",

@@ -1,14 +1,14 @@
 ---
 type: hardware-catalog
 title: AI 芯片地图
-description: 本次公开来源扫描：**139 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3
-  条特殊 SRAM 架构，35 条待核或低于门槛。
+description: 本次公开来源扫描：**140 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3
+  条特殊 SRAM 架构，36 条待核或低于门槛。
 status: stable
 tags:
 - accelerators
 sources:
 - id: legacy
-  resource: https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md
+  resource: https://github.com/AlexHJH/obsidian-base/blob/48b969bb6c300c18a07908ab1e7ecf1fe341fa15/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md
   title: chip-map/AI 芯片地图.md
 - id: ref-1
   resource: https://www.qualcomm.com/laptops/products
@@ -27,7 +27,7 @@ sources:
   title: 原笔记引用（迁移时未复核）
 generated:
   by: process:obsidian-okf-import
-  at: '2026-12-12T09:58:41+08:00'
+  at: '2026-12-19T09:58:49+08:00'
 x-kc-complements:
 - /wiki/concepts/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md
 - /wiki/concepts/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md
@@ -37,11 +37,11 @@ x-kc-complements:
 
 ## 摘要
 
-本次公开来源扫描：**139 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，35 条待核或低于门槛。
+本次公开来源扫描：**140 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，36 条待核或低于门槛。
 
 这是原库的结构化导读；原文保留，历史数字和主张未重新背书。
 
-- [打开原笔记](https://github.com/AlexHJH/obsidian-base/blob/764f314f7819fb09cc950e701030beaf9e0f0ba0/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md)（Git 版本固定）
+- [打开原笔记](https://github.com/AlexHJH/obsidian-base/blob/48b969bb6c300c18a07908ab1e7ecf1fe341fa15/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md)（Git 版本固定）
 - 所属专题：[AI 芯片与硅架构](../synthesis/accelerators.md)
 
 ## 原文内容
