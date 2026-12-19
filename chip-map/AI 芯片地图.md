@@ -1,8 +1,8 @@
 # AI 芯片地图
 
-本次公开来源扫描：**139 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，35 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
+本次公开来源扫描：**140 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，36 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
 
-最近增量核对：2026-12-12（上次增量：2026-12-09）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
+最近增量核对：2026-12-19（上次增量：2026-12-12）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
 
 - 门槛为 **AI 算力 ≥80 TOPS，且外部或统一内存峰值带宽 ≥128 GB/s**。矩阵算力也可按公开精度的 ≥80 TFLOPS 入选（同为每秒万亿次运算的数量级，不等于 INT8 TOPS）。原样保留精度、稀疏与量化口径；不能用 FP4 稀疏的数字和 INT8 稠密直接排名；不同 GPU、NPU 或 CPU 的峰值不相加凑门槛。
 - 带宽是十进制 GB/s。明确区分显存、片上 SRAM、DMA、PCIe、芯片互联和机架聚合。容量保留厂商 GB 或 GiB。带宽和算力必须对应同一 SKU 与范围；整卡多芯片合计可用于板卡对照，不视为单芯片共享内存。
@@ -152,6 +152,7 @@
 | Apple M6（Mac mini） | 待核 | SoC；TB4；按容量档位 | 16 GB / 24 或 32 GB UMA | 153（16 GB）；170（24 / 32 GB） | 双 16 核 Neural Engine；绝对 AI 峰值待核 | [Mac mini 规格](https://www.apple.com/mac-mini/specs/) |
 | 华为昇腾 950DT（2025 路线图） | 路线图 | 2025 keynote 封装目标，不同于云端 A5 | 144 GB HiZQ 2.0 HBM | 4000 | 950 家族 1 PFLOPS FP8 / 2 PFLOPS MXFP4；未落实此 SKU 对应口径 | [华为 2025 keynote](https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech) |
 | 华为昇腾 960 / 970 / 980 | 路线图 | 2026 路线披露；960DT / 960PR 分别目标 2027 Q1 / Q3 | 待核 SKU | 待核 SKU | 不当实测或交付承诺 | [华为 2026 路线图更新](https://www.huawei.com/en/news/2026/9/hc-wang-keynote) |
+| 海光深算四号（DCU-4G） | 2026-12-15 公司公告；工程样片与生态适配 | 多芯粒；单配置规格待核，不从 scaleX 超节点倒推 | 发布会报道 288 GB；厂商公告未列数值 | 发布会报道 7200；同配置官方规格待核 | 未核到同 SKU、精度与稠密口径的厂商峰值 | [公司 2026-051 公告原文（镜像）](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760441&stockid=688041) |
 | 沐曦 曦云 C500 | 待核 | 单卡；MetaXLink 不是显存带宽 | 64 GB 高带宽显存 | 官方产品页未量化 | 官方产品页未量化 | [沐曦 C500](https://www.metax-tech.com/prod.html?cid=107&id=21) |
 | Qualcomm Dragonfly AI200 | 少量云端评估 | 单卡容量；414 TB/s 为 56 卡机架汇总 | 768 GB LPDDR5X | 独立单卡物理口径待核 | 绝对算力待核 | [Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai200) · [2026-11-17 Cirrascale](https://www.cirrascale.com/press/qualcomm-and-cirrascale-ai-inference) |
 | Qualcomm Dragonfly AI250 | Gen1 硅片验证；计划 2027 H1 送样 | HBC 133 TB/s 每卡有效值，不是 DRAM 物理带宽 | 厂商称 768 GB | 物理带宽待核 | 绝对算力待核 | [Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai250) · [2026-11-02 HBC 验证](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-validated-silicon-ai-inference) |
@@ -180,6 +181,8 @@
 | 算能 SC5-3-H | 低于门槛；已发布 | 整卡；75 W；PCIe 3 ×8；已列 INT8 算力低于门槛 | 36 GB LPDDR4X | 192 | 52.8 TOPS INT8 | [算能 SC5 V1.0](https://sophon-file.sophon.cn/sophon-prod-s3/drive/21/11/19/10/%E6%99%BA%E7%AE%97%E5%8D%A1SC5%E7%B3%BB%E5%88%97%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5_V1.0.pdf) |
 
 ## 本轮口径说明
+
+- **12 月 19 日增量**：海光 DCU-4G 新增为待核。288 GB / 7.2 TB/s 是[发布会现场报道](https://www.eet-china.com/mp/a546782.html)所列，不代替同 SKU 的厂商规格；[曙光官方 scaleX 发布](https://www.sugon.com/cut?id=3091&nav_id=48)描述的是系统，不用于倒推单颗参数。DeepSeek 确认 [V4.1-Flash-1214 采用 NVIDIA 与昇腾 950DT 联合训练](https://api-docs.deepseek.com/zh-cn/news/news261214/)，这是训练使用证据，不说明具体封装、显存档位、推理吞吐或售价；保留 950DT 原有两条口径，不提升分组。
 
 - **12 月 12 日增量**：Eagle-N A0 为 64 TOPS / 64 GB / 120 GB/s，不达标；B0 的 DRAM 与 UCIe 是两项指标。D35 已有授权分销，但未核实可现货容量规格或价目；本地 Qwen 9B 演示没有延迟和吞吐。S5000 公告是一个以训练为主的集群交付，安装和上电为客户反馈，不是推理验收或可购库存。
 - **同芯片不同整机规格**：MSI EdgeMesa X-005US 的标称统一带宽是 273 GB/s，不沿用 ASUS 的 300 GB/s。两者均为 6,144 核 N1X；MSI 不单计一条芯片记录，也不凭数字反推时钟。Dell DM1273 确认发布、具体带宽待核。Furiosa RNGD 当前卡 TDP 为 180 W，不将旧文档的 150 W 推定为另一个已证实的 SKU。
