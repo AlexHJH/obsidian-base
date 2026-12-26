@@ -2,7 +2,7 @@
 
 本次公开来源扫描：**140 条规格记录**，其中 **101 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，36 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
 
-最近增量核对：2026-12-19（上次增量：2026-12-12）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
+最近增量核对：2026-12-26（上次增量：2026-12-19）。覆盖 Mac 和 AI PC、边缘模组、离散 GPU、国产与国际加速卡、云芯片和路线图。
 
 - 门槛为 **AI 算力 ≥80 TOPS，且外部或统一内存峰值带宽 ≥128 GB/s**。矩阵算力也可按公开精度的 ≥80 TFLOPS 入选（同为每秒万亿次运算的数量级，不等于 INT8 TOPS）。原样保留精度、稀疏与量化口径；不能用 FP4 稀疏的数字和 INT8 稠密直接排名；不同 GPU、NPU 或 CPU 的峰值不相加凑门槛。
 - 带宽是十进制 GB/s。明确区分显存、片上 SRAM、DMA、PCIe、芯片互联和机架聚合。容量保留厂商 GB 或 GiB。带宽和算力必须对应同一 SKU 与范围；整卡多芯片合计可用于板卡对照，不视为单芯片共享内存。
@@ -181,6 +181,8 @@
 | 算能 SC5-3-H | 低于门槛；已发布 | 整卡；75 W；PCIe 3 ×8；已列 INT8 算力低于门槛 | 36 GB LPDDR4X | 192 | 52.8 TOPS INT8 | [算能 SC5 V1.0](https://sophon-file.sophon.cn/sophon-prod-s3/drive/21/11/19/10/%E6%99%BA%E7%AE%97%E5%8D%A1SC5%E7%B3%BB%E5%88%97%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5_V1.0.pdf) |
 
 ## 本轮口径说明
+
+- **12 月 26 日增量核对**：Intel [12 月 23 日 D270 推理报告](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)使用一张 160 GiB LPDDR5X 工程卡、350 W cap、Qwen4-35B-A3B MXFP4。报告的均值 TPOT 与聚合吞吐不用于替代原始峰值或 P95，保持原 D270 规格条目及合作方 480 GB 容量边界，详见 [[大模型推理性能与成本基线]]。本周未核实同时满足双门槛的新 SKU；海光 DCU-4G 仍按待核保留，不以媒体峰值或超节点反推单配置。
 
 - **12 月 19 日增量**：海光 DCU-4G 新增为待核。288 GB / 7.2 TB/s 是[发布会现场报道](https://www.eet-china.com/mp/a546782.html)所列，不代替同 SKU 的厂商规格；[曙光官方 scaleX 发布](https://www.sugon.com/cut?id=3091&nav_id=48)描述的是系统，不用于倒推单颗参数。DeepSeek 确认 [V4.1-Flash-1214 采用 NVIDIA 与昇腾 950DT 联合训练](https://api-docs.deepseek.com/zh-cn/news/news261214/)，这是训练使用证据，不说明具体封装、显存档位、推理吞吐或售价；保留 950DT 原有两条口径，不提升分组。
 
