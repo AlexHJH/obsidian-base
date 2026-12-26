@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/AlexHJH/obsidian-base/blob/48b969bb6c300c18a07908ab1e7ecf1fe341fa15/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
+  "source": "https://github.com/AlexHJH/obsidian-base/blob/7825e35154ed7cf2a13d849fac1b9987ffefe983/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
   "documentation": "第一列为记录名称；cells 保留原表各列 Markdown 和各自口径，不重算门槛。不同分组列定义可能不同。",
   "rows": [
     {
