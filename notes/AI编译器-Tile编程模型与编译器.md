@@ -14,4 +14,6 @@
 
 先看 cuTile 向量加法里 block 与 tile 的边界，再对读 Triton 和 CuTe DSL 的 GEMM：标出 `C[M,N]` 的归属、K 循环如何搬运、累加器在哪儿驻留，随后对照 PTO 事件和 RViSA 的寄存器约束。教程跑通、IR／汇编出现预期指令、真机实测搬运与计算有重叠，是三种不同证据。
 
+延伸阅读　[[Agentic-IC-架构探索与软硬件协同]] 比较 Redwood、Jalapeño 与 MTIA，分别看 Agent 能改动哪些硬件、数据布局和 kernel。
+
 关联：[[AI编译器2026格局]]、[[NVIDIA-Tensor-Core-TMA与AI指令体系]]、[[RISC-V矩阵扩展两年进展-2024-2026]]。

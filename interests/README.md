@@ -10,6 +10,7 @@
 - 量化交易策略 (A股)
 - MLX / Apple Silicon 推理
 - AI 芯片 & 半导体
+- Agentic IC / AI for Chip Design（[[Agentic-IC-知识地图]]，含 [GitHub 入口](../notes/Agentic-IC-知识地图.md)）。跟踪大模型直接参与 AI 芯片与 CPU 研发的证据，覆盖架构搜索、软硬件协同、RTL/HLS、形式验证与调试、PPA、物理实现、MetaEDA 和硅后实测。关注 Jalapeño、TPU、Apple、NVIDIA、Trainium、Architect Labs、Verkor、华为、香山、MiniMax 和 EDA 生态。优先查 DAC、ICCAD、ISSCC、Hot Chips、ISCA/MICRO、arXiv、开源仓和团队原文，记录人类输入、对照基线、验证范围和工具成本。区分仿真、FPGA、版图、送制造与回片，有新证据或反例时更新专题。
 - MLSys / OSDI 等系统顶会
 - AI 编译器 (TVM, Triton, MLIR)
 - 大模型推理 & 部署

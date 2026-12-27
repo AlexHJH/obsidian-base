@@ -21,6 +21,7 @@ VERSION = "2026-12-08T06:30:00Z"
 WIKI_LINK = re.compile(r"\[\[([^\]#|]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 URL = re.compile(r'https://[^\s<>\[\]"`；，。）]+')
 TOPICS = {
+    "agentic-ic": ("Agentic IC · 大模型参与芯片研发", "按人类输入、Agent 可改动的设计、验证方式和最终产物比较研究进展。先读知识地图，再查案例编号和公开来源。"),
     "accelerators": ("AI 芯片与硅架构", "先区分单芯片、整卡和整机，再看精度、稀疏和内存层级。芯片地图用于规格筛选，不能直接预测推理吞吐。"),
     "serving": ("大模型推理、内存与成本", "先验证容量、拓扑和运行时能力，再用每请求 P95 TPOT <100 ms 与达标输出 token 算成本。W4/W8、冷/热前缀、预填充/解码分开对照。"),
     "riscv": ("RISC-V、K1/K3 与编译器", "矩阵扩展的标准状态、编译器派发与真机执行分别验证。回归证据区分原始输出一致性、算子正确性和性能。"),
@@ -28,6 +29,14 @@ TOPICS = {
     "industry": ("产业、量化与阅读研究", "保留发布日期和原始口径，区分来源自述、公开材料和研究判断；历史文章不自动当作当前结论。"),
 }
 RECIPES = {
+    "agentic-ic-evidence": (
+        "Agentic IC 研究证据核对清单", "agentic-ic",
+        "1. 记录团队事先给出的算法、架构规格、参考实现、测试环境和可复用 IP。\n"
+        "2. 追踪 Agent 实际修改的对象，区分软件映射、微架构、RTL、验证脚本和 EDA 算法。\n"
+        "3. 查独立检查器、隐藏输入、形式证明的约束和未覆盖场景。FPGA 映射、上板运行、GDS、送制造和回片分列。\n"
+        "4. 确认分母和对照组，分别记录人时、工期、推理与 EDA 成本、PPA 和系统实测。保留反例与版本。",
+        ("Agentic-IC-知识地图", "Agentic-IC-评测与研发成本", "2026-12-27-Agentic-IC-案例与证据"),
+    ),
     "serving-review": (
         "大模型推理方案评估清单", "serving",
         "1. 锁定具体模型版本、权重格式、真实分片大小、输入和输出长度。\n"
@@ -87,6 +96,8 @@ def metadata(kind, title, description, topic, sources, *, draft=False, edges=(),
 
 
 def area(name: str) -> str:
+    if re.match(r"^(?:\d{4}-\d{2}-\d{2}-)?Agentic-IC-", name, re.I):
+        return "agentic-ic"
     if re.search(r"RISC-V|K1-K3|AI编译器|Triton390", name):
         return "riscv"
     if re.search(r"3D键合|芯片|昇腾|TPU", name):
@@ -211,6 +222,8 @@ def compile_bundle(dst: Path) -> None:
             draft=o["folder"] == "sources" or bool(absent),
             edges=[x["path"] for x in found], at=max(VERSION, o["at"]))
 
+    # Keep the original edition dates for old topics, and pin new ones to their inputs.
+    topic_dates = {"agentic-ic": max((x["at"] for x in original if x["topic"] == "agentic-ic"), default=VERSION)}
     for slug, (title, rule) in TOPICS.items():
         path = f"wiki/synthesis/{slug}.md"
         matched = [x for x in original if x["topic"] == slug]
@@ -224,7 +237,7 @@ def compile_bundle(dst: Path) -> None:
                 body += "## " + label + "\n\n" + "\n".join("- " + link(x["title"], x["path"], path) for x in subset) + "\n\n"
         put(path, title, rule, slug, "synthesis", body,
             [source("/" + quote(x["path"], safe="/-._~"), x["title"], f"note-{i}")
-             for i, x in enumerate(matched, 1)])
+             for i, x in enumerate(matched, 1)], at=topic_dates.get(slug, VERSION))
 
     for slug, (title, topic, steps, names) in RECIPES.items():
         path = f"wiki/patterns/{slug}.md"
@@ -233,7 +246,7 @@ def compile_bundle(dst: Path) -> None:
             "- " + link(x["title"], x["path"], path) for x in refs)
         put(path, title, steps.splitlines()[0][3:], topic, "patterns", body,
             [source("/" + quote(x["path"], safe="/-._~"), x["title"], f"note-{i}")
-             for i, x in enumerate(refs, 1)])
+             for i, x in enumerate(refs, 1)], at=topic_dates.get(topic, VERSION))
     for f, label in FOLDERS.items():
         path = f"wiki/{f}/index.md"
         doc(dst, path, "# " + label + "\n\n" + "\n".join("- " + link(t, p, path) for p, t, _, group in entries if group == f))
@@ -247,6 +260,7 @@ def compile_bundle(dst: Path) -> None:
     doc(dst, "index.md", out, {"okf_version": "0.3", "title": "Jinghui 的技术知识库",
                                "description": "Obsidian 原笔记的公开、可追溯技术知识索引与验证清单。"})
     log = "## 2026-12-08\n\n- **初始化**：建立 OKF v0.3 公开知识层，保留原库路径与历史。\n- **分层**：编译专题、清单与导读；迁移不制造已验证事实。\n"
+    log = "## 2026-12-27\n\n- 新增 [Agentic IC](wiki/synthesis/agentic-ic.md) 专题、案例档案和研究证据核对清单。\n\n" + log
     doc(dst, "log.md", "# 编译知识库变更日志\n\n" + log)
     doc(dst, "raw/README.txt", "# 公开输入与迁移审计\n\n原始内容由原 vault 持有。sources.json 记录固定版本的 GitHub 链接和内容哈希，避免复制日记、Obsidian 运行状态或私有工作材料。\n\n历史缺口表不是新证据；不要猜测或自动创建缺失笔记。芯片表导出只保存原公开表的字面列值。")
     for name, data in {"sources.json": catalog, "legacy-link-gaps.json": missing}.items():

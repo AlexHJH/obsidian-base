@@ -4,6 +4,8 @@
 
 新增入口：[OKF 编译知识库](okf/index.md) · [编译与校验](tools/README.md)
 
+专题地图　[Agentic IC · 大模型参与芯片研发](notes/Agentic-IC-知识地图.md) · [案例与来源](notes/sources/2026-12-27-Agentic-IC-案例与证据.md)
+
 ## 目录结构
 
 | 目录 | 用途 | 谁写 |

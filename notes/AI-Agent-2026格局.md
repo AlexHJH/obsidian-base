@@ -4,6 +4,8 @@
  整理自: [[inbox/2026-06-13-ClaudeCode-AI编程拐点]], [[inbox/2026-06-13-AI-Agent框架]], [[inbox/2026-06-13-MCP与Agent范式]], [[inbox/2026-06-17-AI-Agent框架2026横评]], [[inbox/2026-06-22-Agent框架2026生产级横评]], [[inbox/2026-06-23-Agent协议生态2026-MCP-A2A-ACP-UCP]]
 - 标签: #AI-Agent #MCP #LangGraph #ClaudeCode #框架对比
 
+芯片研发中的应用见 [[Agentic-IC-知识地图]]。[[Agentic-IC-验证与调试]] 对比了 Agent 读取波形、生成用例和分析回归失败的工程实例。
+
 ## 范式跃迁
 2026 年 Agent 从"被动响应"转向"主动决策"，三大驱动力：MCP 协议标准化、长期记忆架构、多 Agent 协作。Gartner 预测 2026 年底 40% 企业应用将集成 AI Agent。
 
