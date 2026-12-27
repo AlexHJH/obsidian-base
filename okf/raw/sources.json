@@ -91,9 +91,9 @@
   },
   {
     "path": "notes/AI-Agent-2026格局.md",
-    "revision": "974ac840f8f3fbb2890c69b9506d73aaf51489ef",
-    "sha256_current": "63ee0317d62fff321877f1378d2c7161840e8eaac04e35a0f09221554b906d87",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/974ac840f8f3fbb2890c69b9506d73aaf51489ef/notes/AI-Agent-2026%E6%A0%BC%E5%B1%80.md"
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "82d99d937b764a4e96067a9e345dc13f403fa571cd91165bc5599ad006074fe0",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/AI-Agent-2026%E6%A0%BC%E5%B1%80.md"
   },
   {
     "path": "notes/AI产业价值链转移.md",
@@ -103,9 +103,9 @@
   },
   {
     "path": "notes/AI编译器-Tile编程模型与编译器.md",
-    "revision": "d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe",
-    "sha256_current": "a2e2a75d7cea212a5e5e0520e73614f379f0605caae288ea7fa54e7a4dd9dad3",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/d8ef50a74490d6e02ce02ec4afa155e8d69d0ebe/notes/AI%E7%BC%96%E8%AF%91%E5%99%A8-Tile%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E4%B8%8E%E7%BC%96%E8%AF%91%E5%99%A8.md"
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "ffc6818cd6f6b90f3b5d59db118b8900ace750f9c4ad31330567991f104d88dc",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/AI%E7%BC%96%E8%AF%91%E5%99%A8-Tile%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E4%B8%8E%E7%BC%96%E8%AF%91%E5%99%A8.md"
   },
   {
     "path": "notes/AI编译器2026格局.md",
@@ -121,9 +121,39 @@
   },
   {
     "path": "notes/AI芯片推理硬件2026全景.md",
-    "revision": "3d9033efc76265ce0965585e1a3029ec6ba990a8",
-    "sha256_current": "58c7f67049f4d8a8b3b6218b8d1ac924a3d2508187c3670d037fade112048d17",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/3d9033efc76265ce0965585e1a3029ec6ba990a8/notes/AI%E8%8A%AF%E7%89%87%E6%8E%A8%E7%90%86%E7%A1%AC%E4%BB%B62026%E5%85%A8%E6%99%AF.md"
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "c95e5a44a4b363ca731d279686d52f4cf86f21bf2ba189d0e90f469d2574b9aa",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/AI%E8%8A%AF%E7%89%87%E6%8E%A8%E7%90%86%E7%A1%AC%E4%BB%B62026%E5%85%A8%E6%99%AF.md"
+  },
+  {
+    "path": "notes/Agentic-IC-架构探索与软硬件协同.md",
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "a184acc7deaf70f2a8562dd9135280ef088743f38e48b1e1cd22c9fd18487921",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/Agentic-IC-%E6%9E%B6%E6%9E%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E8%BD%AF%E7%A1%AC%E4%BB%B6%E5%8D%8F%E5%90%8C.md"
+  },
+  {
+    "path": "notes/Agentic-IC-物理实现与MetaEDA.md",
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "9bd491a9405a0f8d0849aadbbc48a66a7deb0f23faf91b264417aca4ed8dd893",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/Agentic-IC-%E7%89%A9%E7%90%86%E5%AE%9E%E7%8E%B0%E4%B8%8EMetaEDA.md"
+  },
+  {
+    "path": "notes/Agentic-IC-知识地图.md",
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "a4b3eca31d75a2b1f4912a1c2a40363dd08567208d532003841780c2145fc5ce",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/Agentic-IC-%E7%9F%A5%E8%AF%86%E5%9C%B0%E5%9B%BE.md"
+  },
+  {
+    "path": "notes/Agentic-IC-评测与研发成本.md",
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "97dcbcd7a4352f529afe709ef4626ec88931b435f23929437bfff7172b5042c3",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/Agentic-IC-%E8%AF%84%E6%B5%8B%E4%B8%8E%E7%A0%94%E5%8F%91%E6%88%90%E6%9C%AC.md"
+  },
+  {
+    "path": "notes/Agentic-IC-验证与调试.md",
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "019229440bd317326b38c19755a92efca2da27bf5d5b2351cdf78581e0848763",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/Agentic-IC-%E9%AA%8C%E8%AF%81%E4%B8%8E%E8%B0%83%E8%AF%95.md"
   },
   {
     "path": "notes/A股量化策略2026.md",
@@ -204,6 +234,12 @@
     "resource": "https://github.com/AlexHJH/obsidian-base/blob/93b8e36eb1adfb86ab3d9589b0c3f133f2592e8a/notes/sources/2026-10-25-zartbot%E5%85%AC%E5%BC%80%E6%96%87%E7%AB%A090%E6%9D%A1%E7%B4%A2%E5%BC%95.md"
   },
   {
+    "path": "notes/sources/2026-12-27-Agentic-IC-案例与证据.md",
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "bb9cd65951693f4ba18b0601c0a065da55f1c71a02d514c61dd492030a2f04c8",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/sources/2026-12-27-Agentic-IC-%E6%A1%88%E4%BE%8B%E4%B8%8E%E8%AF%81%E6%8D%AE.md"
+  },
+  {
     "path": "notes/zartbot文章阅读地图.md",
     "revision": "6aadbbab3ad919e627967978fb5afb981016be3b",
     "sha256_current": "b192cb67686d0827d56aa4a4c52f586d4d78d62177b994f352d6397d2a21d8f5",
@@ -241,14 +277,14 @@
   },
   {
     "path": "notes/芯片架构与实测数据源.md",
-    "revision": "afc1f4e531e7876b5114504c8ede538b6126a201",
-    "sha256_current": "1a1de67008f149b16f2d1da05b9819741f197e8e148d6aecb6fa21838d4567d9",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/afc1f4e531e7876b5114504c8ede538b6126a201/notes/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md"
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "15610c8b5147a5355f13cf0d49404ff817246518e2e05e3aa3282428ddb9dc3d",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md"
   },
   {
     "path": "notes/长上下文与推理运行时.md",
-    "revision": "7825e35154ed7cf2a13d849fac1b9987ffefe983",
-    "sha256_current": "a68533d7db2efbe6bdab472b69f1976ad3b29aa5ae1b1e88fbc48d14034144ad",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/7825e35154ed7cf2a13d849fac1b9987ffefe983/notes/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md"
+    "revision": "a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea",
+    "sha256_current": "1bcad0c4048ea569fcea42f55ff5b5140c3c7c262c21ad66f499ee05ce7c7500",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/a9051acd0dc6aed3b447d78ebdc51b4c77e2a5ea/notes/%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E6%8E%A8%E7%90%86%E8%BF%90%E8%A1%8C%E6%97%B6.md"
   }
 ]

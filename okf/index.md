@@ -10,6 +10,7 @@ description: Obsidian 原笔记的公开、可追溯技术知识索引与验证�
 
 ## 专题综述
 
+- [Agentic IC · 大模型参与芯片研发](wiki/synthesis/agentic-ic.md)
 - [AI 芯片与硅架构](wiki/synthesis/accelerators.md)
 - [大模型推理、内存与成本](wiki/synthesis/serving.md)
 - [RISC-V、K1/K3 与编译器](wiki/synthesis/riscv.md)
@@ -18,6 +19,7 @@ description: Obsidian 原笔记的公开、可追溯技术知识索引与验证�
 
 ## 验证清单
 
+- [Agentic IC 研究证据核对清单](wiki/patterns/agentic-ic-evidence.md)
 - [大模型推理方案评估清单](wiki/patterns/serving-review.md)
 - [K1/K3 后端变更回归清单](wiki/patterns/k3-regression.md)
 - [芯片地图收录与复核清单](wiki/patterns/chip-screening.md)
@@ -35,6 +37,11 @@ description: Obsidian 原笔记的公开、可追溯技术知识索引与验证�
 - [AI 编译器 2026 格局](wiki/concepts/AI%E7%BC%96%E8%AF%91%E5%99%A82026%E6%A0%BC%E5%B1%80.md)
 - [内存与互联：从 LPDDR、GDDR、HBM 到多卡多机](wiki/concepts/AI%E8%8A%AF%E7%89%87%E5%86%85%E5%AD%98%E4%B8%8E%E4%BA%92%E8%81%94-LPDDR-GDDR-HBM%E5%88%B0%E5%A4%9A%E5%8D%A1%E5%A4%9A%E6%9C%BA.md)
 - [AI 芯片推理硬件 2026 全景](wiki/concepts/AI%E8%8A%AF%E7%89%87%E6%8E%A8%E7%90%86%E7%A1%AC%E4%BB%B62026%E5%85%A8%E6%99%AF.md)
+- [Agentic IC｜架构探索与软硬件协同](wiki/concepts/Agentic-IC-%E6%9E%B6%E6%9E%84%E6%8E%A2%E7%B4%A2%E4%B8%8E%E8%BD%AF%E7%A1%AC%E4%BB%B6%E5%8D%8F%E5%90%8C.md)
+- [Agentic IC｜物理实现与 MetaEDA](wiki/concepts/Agentic-IC-%E7%89%A9%E7%90%86%E5%AE%9E%E7%8E%B0%E4%B8%8EMetaEDA.md)
+- [Agentic IC 知识地图](wiki/concepts/Agentic-IC-%E7%9F%A5%E8%AF%86%E5%9C%B0%E5%9B%BE.md)
+- [Agentic IC｜评测与研发成本](wiki/concepts/Agentic-IC-%E8%AF%84%E6%B5%8B%E4%B8%8E%E7%A0%94%E5%8F%91%E6%88%90%E6%9C%AC.md)
+- [Agentic IC｜验证与调试](wiki/concepts/Agentic-IC-%E9%AA%8C%E8%AF%81%E4%B8%8E%E8%B0%83%E8%AF%95.md)
 - [A 股量化策略 2026](wiki/concepts/A%E8%82%A1%E9%87%8F%E5%8C%96%E7%AD%96%E7%95%A52026.md)
 - [HBF (High Bandwidth Flash) — AI 推理内存新层级](wiki/concepts/HBF-NAND-AI%E6%8E%A8%E7%90%86%E5%86%85%E5%AD%982026.md)
 - [K1/K3 上游变更与回归档案](wiki/concepts/K1-K3%E4%B8%8A%E6%B8%B8%E5%8F%98%E6%9B%B4%E4%B8%8E%E5%9B%9E%E5%BD%92%E6%A1%A3%E6%A1%88.md)
@@ -71,6 +78,7 @@ description: Obsidian 原笔记的公开、可追溯技术知识索引与验证�
 - [NVIDIA AI 指令：一手来源、版本锚点与时间线](wiki/sources/2026-10-25-NVIDIA-AI%E6%8C%87%E4%BB%A4-%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90%E4%B8%8E%E6%97%B6%E9%97%B4%E7%BA%BF.md)
 - [RISC-V 矩阵扩展：一手来源、版本与时间线](wiki/sources/2026-10-25-RISC-V%E7%9F%A9%E9%98%B5%E6%89%A9%E5%B1%95-%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90%E4%B8%8E%E6%97%B6%E9%97%B4%E7%BA%BF.md)
 - [zartbot 公开文章90条索引](wiki/sources/2026-10-25-zartbot%E5%85%AC%E5%BC%80%E6%96%87%E7%AB%A090%E6%9D%A1%E7%B4%A2%E5%BC%95.md)
+- [Agentic IC 案例与证据（2026-12-27）](wiki/sources/2026-12-27-Agentic-IC-%E6%A1%88%E4%BE%8B%E4%B8%8E%E8%AF%81%E6%8D%AE.md)
 
 ## 审计与更新
 
