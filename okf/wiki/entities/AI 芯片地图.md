@@ -1,14 +1,14 @@
 ---
 type: hardware-catalog
 title: AI 芯片地图
-description: 本次公开来源扫描：**192 条规格记录**，其中 **147 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3
-  条特殊 SRAM 架构，42 条待核或低于门槛。
+description: 本次公开来源扫描：**248 条规格记录**，其中 **192 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3
+  条特殊 SRAM 架构，53 条待核或低于门槛。
 status: stable
 tags:
 - accelerators
 sources:
 - id: legacy
-  resource: https://github.com/AlexHJH/obsidian-base/blob/329a0c3560f052257bb75f96d0a69a98a0ef2b07/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md
+  resource: https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md
   title: chip-map/AI 芯片地图.md
 - id: ref-1
   resource: https://www.qualcomm.com/laptops/products
@@ -27,21 +27,21 @@ sources:
   title: 原笔记引用（迁移时未复核）
 generated:
   by: process:obsidian-okf-import
-  at: '2026-12-27T17:21:01+08:00'
+  at: '2026-12-29T00:55:13+08:00'
 x-kc-complements:
-- /wiki/concepts/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md
 - /wiki/concepts/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md
+- /wiki/concepts/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md
 ---
 
 # AI 芯片地图
 
 ## 摘要
 
-本次公开来源扫描：**192 条规格记录**，其中 **147 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，42 条待核或低于门槛。
+本次公开来源扫描：**248 条规格记录**，其中 **192 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，53 条待核或低于门槛。
 
 这是原库的结构化导读；原文保留，历史数字和主张未重新背书。
 
-- [打开原笔记](https://github.com/AlexHJH/obsidian-base/blob/329a0c3560f052257bb75f96d0a69a98a0ef2b07/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md)（Git 版本固定）
+- [打开原笔记](https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md)（Git 版本固定）
 - 所属专题：[AI 芯片与硅架构](../synthesis/accelerators.md)
 
 ## 原文内容
@@ -57,8 +57,8 @@ x-kc-complements:
 
 ## 相关知识条目
 
-- [芯片架构与实测数据源](../concepts/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md)
 - [大模型推理性能与成本基线](../concepts/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md)
+- [芯片架构与实测数据源](../concepts/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md)
 
 ## 数据索引
 

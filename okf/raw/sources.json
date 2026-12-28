@@ -1,9 +1,9 @@
 [
   {
     "path": "chip-map/AI 芯片地图.md",
-    "revision": "7825e35154ed7cf2a13d849fac1b9987ffefe983",
-    "sha256_current": "396dc1a2b0da77e9c782316ddc4c8b36c71e6982d71e80711b2d08eba9b912e1",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/7825e35154ed7cf2a13d849fac1b9987ffefe983/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
+    "revision": "04c16e72809c6d21d5b09df69a3b453bc9c7c305",
+    "sha256_current": "b088c507223bff2aafea483afe867eef25219c23807fee8c75a2a550990aef7a",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md"
   },
   {
     "path": "inbox/2026-11-25-AI编译器-Triton390-删block-pointer与后端插件化.md",
@@ -253,9 +253,9 @@
   },
   {
     "path": "notes/大模型推理性能与成本基线.md",
-    "revision": "7825e35154ed7cf2a13d849fac1b9987ffefe983",
-    "sha256_current": "3e0ed522e846e1790a3cde4561d502dd5cedb4bc1605a0fd425774c1b4b811da",
-    "resource": "https://github.com/AlexHJH/obsidian-base/blob/7825e35154ed7cf2a13d849fac1b9987ffefe983/notes/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md"
+    "revision": "04c16e72809c6d21d5b09df69a3b453bc9c7c305",
+    "sha256_current": "423a33826f31e7f293e6fe4ca1b72b5883f224fd8bca60242ffa8d2c69259ca2",
+    "resource": "https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/notes/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md"
   },
   {
     "path": "notes/推理引擎格局-vLLM-SGLang.md",

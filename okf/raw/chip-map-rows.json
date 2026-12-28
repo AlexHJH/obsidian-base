@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/AlexHJH/obsidian-base/blob/329a0c3560f052257bb75f96d0a69a98a0ef2b07/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
+  "source": "https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
   "documentation": "第一列为记录名称；cells 保留原表各列 Markdown 和各自口径，不重算门槛。不同分组列定义可能不同。",
   "rows": [
     {
@@ -144,6 +144,54 @@
         "204.8",
         "78 TOPS INT8 稠密，156 TOPS 稀疏",
         "[NVIDIA 模组与分引擎算力表](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)"
+      ]
+    },
+    {
+      "section": "Mac、AI PC 与边缘",
+      "cells": [
+        "地瓜机器人 RDK S600（旭日 S600）",
+        "官方披露",
+        "单核心模组，4 核 Nash BPU",
+        "32／64 GB LPDDR5-6400，256-bit",
+        "204.8",
+        "560 TOPS INT8 BPU（稀疏未列）",
+        "[RDK S600 规格](https://cn.d-robotics.cc/rdks600) · [DDR 位宽与频率](https://developer.d-robotics.cc/rdk_s_doc/Advanced_development/linux_development/hardware_unit_test/ddr_bandwidth)"
+      ]
+    },
+    {
+      "section": "Mac、AI PC 与边缘",
+      "cells": [
+        "爱芯元智 AX8860",
+        "官方披露",
+        "单 SoC，2 个 PCIe 5.0 ×4 接口，RC／EP",
+        "最高 64 GB LPDDR5／5X，128-bit",
+        "136",
+        "256 TOPS NPU（厂商等效值，未标基准精度）",
+        "[AX8860 型号页](https://www.axera-tech.com/en/product/3294.html)"
+      ]
+    },
+    {
+      "section": "Mac、AI PC 与边缘",
+      "cells": [
+        "爱芯元智 AX8860P",
+        "官方披露",
+        "单 SoC，3 个 PCIe 5.0 ×4 接口，RC／EP",
+        "最高 128 GB LPDDR5／5X，256-bit",
+        "273",
+        "256 TOPS NPU（厂商等效值，未标基准精度）",
+        "[AX8860P 型号页](https://www.axera-tech.com/en/product/3295.html)"
+      ]
+    },
+    {
+      "section": "Mac、AI PC 与边缘",
+      "cells": [
+        "芯擎科技 龍鹰二号",
+        "官方路线图",
+        "车规 SoC，计划 2027 Q1 启动适配",
+        "LPDDR6／5X／5，容量待核",
+        "最高 518（LPDDR6）",
+        "200 TOPS AI（厂商值，精度与稀疏未列）",
+        "[芯擎产品发布](https://www.siengine.com/news/info.aspx?itemid=1442) · [LPDDR6 内存带宽](https://www.siengine.com/news/info.aspx?itemid=1450)"
       ]
     },
     {
@@ -461,6 +509,222 @@
     {
       "section": "桌面与移动 GPU、工作站",
       "cells": [
+        "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "已发布",
+        "移动独显，GPU 子系统 80–150 W",
+        "16 GB GDDR6，18 Gbps × 256-bit",
+        "576（所列配置理论值）",
+        "686 AI TOPS（厂商口径，精度与稀疏未列）",
+        "[NVIDIA 移动规格](https://www.nvidia.com/en-us/geforce/laptops/compare/) · [PC 工房显存速率](https://www.pc-koubou.jp/magazine/5845)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA GeForce RTX 4080 Laptop GPU",
+        "已发布",
+        "移动独显，GPU 子系统 60–150 W",
+        "12 GB GDDR6，18 Gbps × 192-bit",
+        "432（所列配置理论值）",
+        "542 AI TOPS（厂商口径，精度与稀疏未列）",
+        "[NVIDIA 移动规格](https://www.nvidia.com/en-us/geforce/laptops/compare/) · [PC 工房显存速率](https://www.pc-koubou.jp/magazine/5845)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "已发布",
+        "移动独显，GPU 子系统 35–115 W",
+        "8 GB GDDR6，16 Gbps × 128-bit",
+        "256（所列配置理论值）",
+        "321 AI TOPS（厂商口径，精度与稀疏未列）",
+        "[NVIDIA 移动规格](https://www.nvidia.com/en-us/geforce/laptops/compare/) · [PC 工房显存速率](https://www.pc-koubou.jp/magazine/5845)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "已发布",
+        "移动独显，GPU 子系统 35–115 W",
+        "8 GB GDDR6，16 Gbps × 128-bit",
+        "256（所列配置理论值）",
+        "233 AI TOPS（厂商口径，精度与稀疏未列）",
+        "[NVIDIA 移动规格](https://www.nvidia.com/en-us/geforce/laptops/compare/) · [PC 工房显存速率](https://www.pc-koubou.jp/magazine/5845)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "已发布",
+        "移动独显，GPU 子系统 35–115 W",
+        "6 GB GDDR6，16 Gbps × 96-bit",
+        "192（所列配置理论值）",
+        "194 AI TOPS（厂商口径，精度与稀疏未列）",
+        "[NVIDIA 移动规格](https://www.nvidia.com/en-us/geforce/laptops/compare/) · [PC 工房显存速率](https://www.pc-koubou.jp/magazine/5845)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX PRO 5000 Blackwell Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 95–175 W（含 Dynamic Boost）",
+        "24 GB GDDR7 ECC",
+        "896",
+        "1824 TOPS FP4 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 80–175 W（含 Dynamic Boost）",
+        "16 GB GDDR7 ECC",
+        "896",
+        "1334 TOPS FP4 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX PRO 3000 Blackwell Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 60–140 W（含 Dynamic Boost）",
+        "12 GB GDDR7 ECC",
+        "672",
+        "992 TOPS FP4 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 45–115 W（含 Dynamic Boost）",
+        "8 GB GDDR7",
+        "384",
+        "572 TOPS FP4 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX PRO 1000 Blackwell Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 35–115 W（含 Dynamic Boost）",
+        "8 GB GDDR7",
+        "384",
+        "440 TOPS FP4 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 35–75 W（含 Dynamic Boost）",
+        "6 GB GDDR7",
+        "288",
+        "294 TOPS FP4 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 5000 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 80–175 W（含 Dynamic Boost）",
+        "16 GB GDDR6 ECC",
+        "576",
+        "682 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 4000 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 60–175 W（含 Dynamic Boost）",
+        "12 GB GDDR6 ECC",
+        "432",
+        "538 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 60–140 W（含 Dynamic Boost）",
+        "12 GB GDDR6 ECC",
+        "432",
+        "369 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 3000 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 35–140 W（含 Dynamic Boost）",
+        "8 GB GDDR6 ECC",
+        "256",
+        "319 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 2000 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 35–140 W（含 Dynamic Boost）",
+        "8 GB GDDR6",
+        "256",
+        "232 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 1000 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 35–140 W（含 Dynamic Boost）",
+        "6 GB GDDR6",
+        "192",
+        "193 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "NVIDIA RTX 500 Ada Generation Laptop GPU",
+        "已发布",
+        "移动工作站，TGP 35–60 W（含 Dynamic Boost）",
+        "4 GB GDDR6",
+        "128",
+        "154 TOPS FP8 稀疏",
+        "[NVIDIA 移动工作站对照表及脚注 5](https://www.nvidia.com/en-us/products/workstations/professional-laptops/compare/)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
         "NVIDIA RTX PRO 6000 Blackwell Workstation",
         "已发布",
         "工作站单卡，最高 600 W",
@@ -624,6 +888,126 @@
         "288",
         "172 TOPS INT8 稠密，343 TOPS 结构化稀疏",
         "[AMD RX 9060](https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7900 XTX",
+        "已发布",
+        "桌面单卡，TBP 355 W",
+        "24 GB GDDR6",
+        "960",
+        "123 TOPS INT8 Matrix，246 TOPS INT4 Matrix（稀疏未列）",
+        "[AMD RX 7900 XTX](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7900 XT",
+        "已发布",
+        "桌面单卡，TBP 315 W",
+        "20 GB GDDR6",
+        "800",
+        "103 TOPS INT8 Matrix，206 TOPS INT4 Matrix（稀疏未列）",
+        "[AMD RX 7900 XT](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xt.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7900 GRE",
+        "已发布",
+        "桌面单卡，TBP 260 W",
+        "16 GB GDDR6",
+        "576",
+        "92 TOPS INT8 Matrix，184 TOPS INT4 Matrix（稀疏未列）",
+        "[AMD RX 7900 GRE](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900-gre.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7800 XT",
+        "已发布",
+        "桌面单卡，TBP 263 W",
+        "16 GB GDDR6",
+        "624",
+        "74.6 TOPS INT8 Matrix，149 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7800 XT](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7700 XT",
+        "已发布",
+        "桌面单卡，TBP 245 W",
+        "12 GB GDDR6",
+        "432",
+        "70.3 TOPS INT8 Matrix，141 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7700 XT](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700-xt.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7700",
+        "已发布",
+        "桌面单卡，TBP 263 W",
+        "16 GB GDDR6",
+        "624",
+        "50.4 TOPS INT8 Matrix，100.7 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7700](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7600 XT",
+        "已发布",
+        "桌面单卡，TBP 190 W",
+        "16 GB GDDR6",
+        "288",
+        "45.1 TOPS INT8 Matrix，90.2 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7600 XT](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7600",
+        "已发布",
+        "桌面单卡，TBP 165 W",
+        "8 GB GDDR6",
+        "288",
+        "43.5 TOPS INT8 Matrix，87 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7600](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7900M",
+        "已发布",
+        "移动独显，最高 180 W",
+        "16 GB GDDR6",
+        "576",
+        "77 TOPS INT8 Matrix，154 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7900M](https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7900m.html)"
+      ]
+    },
+    {
+      "section": "桌面与移动 GPU、工作站",
+      "cells": [
+        "AMD Radeon RX 7800M",
+        "已发布",
+        "移动独显，最高 180 W",
+        "12 GB GDDR6",
+        "432",
+        "78.1 TOPS INT8 Matrix，156 TOPS INT4 Matrix（仅 INT4 过线，稀疏未列）",
+        "[AMD RX 7800M](https://www.amd.com/en/products/graphics/laptops/radeon/7000-series/amd-radeon-rx-7800m.html)"
       ]
     },
     {
@@ -811,11 +1195,11 @@
       "cells": [
         "Intel GPU D270（Crescent Island）",
         "官方披露／样品阶段",
-        "Intel 自有单卡；350 W 上限；合作方容量上限单独看",
-        "160 GB LPDDR5X",
+        "Intel 自有卡，PCIe 5.0 ×16，350 W，合作伙伴设计最高 480 GB",
+        "160 GB LPDDR5X（工程机记录 160 GiB）",
         "1500",
         "1300 TFLOPS FP8（厂商峰值）",
-        "[Intel D 系列规格](https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html) · [样品与实验配置](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html)"
+        "[Intel D 系列规格](https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html) · [样品与实验配置](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html) · [Intel 四卡工程机与单卡实测](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)"
       ]
     },
     {
@@ -833,6 +1217,42 @@
     {
       "section": "数据中心 GPU 与云端 ASIC",
       "cells": [
+        "NVIDIA A100 40GB PCIe",
+        "已发布",
+        "单卡，250 W",
+        "40 GB HBM2",
+        "1555",
+        "624 TOPS INT8 稠密，1248 TOPS 稀疏",
+        "[NVIDIA A100 规格表](https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf#page=1)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "NVIDIA A100 80GB PCIe",
+        "已发布",
+        "单卡，300 W",
+        "80 GB HBM2e",
+        "1935",
+        "624 TOPS INT8 稠密，1248 TOPS 稀疏",
+        "[NVIDIA A100 规格表](https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf#page=1)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "NVIDIA A100 40GB SXM",
+        "已发布",
+        "单 GPU 模组，400 W",
+        "40 GB HBM2",
+        "1555",
+        "624 TOPS INT8 稠密，1248 TOPS 稀疏",
+        "[NVIDIA A100 规格表](https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf#page=1)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
         "NVIDIA A100 80GB SXM",
         "已发布",
         "单 GPU 模组；非 PCIe 版",
@@ -840,6 +1260,30 @@
         "2039",
         "624 TOPS INT8 稠密",
         "[NVIDIA A100](https://www.nvidia.com/en-us/data-center/a100/)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "NVIDIA A10",
+        "已发布",
+        "单卡，150 W",
+        "24 GB GDDR6",
+        "600",
+        "250 TOPS INT8 稠密，500 TOPS 稀疏",
+        "[NVIDIA A10](https://www.nvidia.com/en-gb/data-center/products/a10-gpu/)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "NVIDIA A30",
+        "已发布",
+        "单卡，165 W",
+        "24 GB HBM2",
+        "933",
+        "330 TOPS INT8 稠密，661 TOPS 稀疏",
+        "[NVIDIA A30](https://gcp-cdnx.nvidia.com/content/dam/en-zz/Solutions/data-center/products/a30-gpu/pdf/a30-datasheet.pdf#page=1)"
       ]
     },
     {
@@ -941,6 +1385,18 @@
     {
       "section": "数据中心 GPU 与云端 ASIC",
       "cells": [
+        "NVIDIA H100 NVL",
+        "已发布",
+        "单张 PCIe 卡，350–400 W，双卡容量分开计",
+        "94 GB HBM3",
+        "3900",
+        "3341 TFLOPS FP8 稀疏",
+        "[NVIDIA H100 两种形态](https://www.nvidia.com/en-us/data-center/h100/)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
         "NVIDIA H100 SXM",
         "已发布",
         "单 GPU 模组",
@@ -948,6 +1404,18 @@
         "3350",
         "3958 TFLOPS FP8 稀疏",
         "[NVIDIA H100](https://www.nvidia.com/en-us/data-center/h100/) · [NVIDIA HGX 组件规格](https://docs.nvidia.com/enterprise-reference-architectures/hgx-ai-factory/latest/components.html)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "NVIDIA H200 NVL",
+        "已发布",
+        "单张 PCIe 卡，最高 600 W",
+        "141 GB HBM3e",
+        "4800",
+        "3341 TFLOPS FP8 稀疏",
+        "[NVIDIA H200 两种形态](https://www.nvidia.com/en-us/data-center/h200/)"
       ]
     },
     {
@@ -996,6 +1464,66 @@
         "22000",
         "35000 TFLOPS NVFP4 稠密训练；50000 稀疏推理",
         "[NVIDIA HGX 平台](https://www.nvidia.com/en-us/data-center/hgx/)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "AMD Instinct MI100",
+        "已发布",
+        "PCIe 单卡",
+        "32 GB HBM2",
+        "1200",
+        "92.3 TOPS INT8（峰值，稀疏未列）",
+        "[AMD MI100](https://www.amd.com/en/products/accelerators/instinct/mi100.html)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "AMD Instinct MI210",
+        "已发布",
+        "PCIe 单卡",
+        "64 GB HBM2e",
+        "1600",
+        "181 TOPS INT8（峰值，稀疏未列）",
+        "[AMD MI210](https://www.amd.com/en/products/accelerators/instinct/mi200/mi210.html)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "AMD Instinct MI250",
+        "已发布",
+        "单 OAM 合计，双 GCD，软件看到两个独立的 64 GB 设备",
+        "128 GB HBM2e",
+        "3200",
+        "362.1 TOPS INT8（峰值，稀疏未列）",
+        "[AMD MI250](https://www.amd.com/en/products/accelerators/instinct/mi200/mi250.html) · [ROCm 内存域](https://rocm.blogs.amd.com/software-tools-optimization/mi200-memory-space/README.html)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "AMD Instinct MI250X",
+        "已发布",
+        "单 OAM 合计，双 GCD，软件看到两个独立的 64 GB 设备",
+        "128 GB HBM2e",
+        "3200",
+        "383 TOPS INT8（峰值，稀疏未列）",
+        "[AMD MI250X](https://www.amd.com/en/products/accelerators/instinct/mi200/mi250x.html) · [ROCm 内存域](https://rocm.blogs.amd.com/software-tools-optimization/mi200-memory-space/README.html)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "AMD Instinct MI300A",
+        "已发布",
+        "单 APU，CPU 与 GPU 共享地址空间",
+        "128 GB HBM3",
+        "5300",
+        "1961.2 TOPS INT8 稠密，3922.3 TOPS 稀疏",
+        "[AMD MI300A](https://www.amd.com/en/products/accelerators/instinct/mi300/mi300a.html) · [精度与稀疏表](https://www.amd.com/content/dam/amd/en/documents/instinct-tech-docs/data-sheets/amd-instinct-mi300a-data-sheet.pdf#page=1)"
       ]
     },
     {
@@ -1099,11 +1627,23 @@
       "cells": [
         "Intel Gaudi 3",
         "已发布",
-        "单加速器",
+        "白皮书的系列参考值，未绑定具体板型，勿与 HL-338 重复计容量",
         "128 GB HBM",
         "3700",
         "1678 TFLOPS FP8 MME（该白皮书口径）",
         "[Intel Gaudi 2/3 白皮书](https://cdrdv2-public.intel.com/817486/gaudi-3-ai-accelerator-white-paper.pdf)"
+      ]
+    },
+    {
+      "section": "数据中心 GPU 与云端 ASIC",
+      "cells": [
+        "Intel Gaudi 3 HL-338 PCIe",
+        "官方披露",
+        "双槽 PCIe 5.0 ×16 单卡，600 W，支持 HLTB-304 四卡连接",
+        "128 GB HBM2e",
+        "3700",
+        "1835 TFLOPS FP8（HL-338 技术日峰值）",
+        "[Intel HL-338 简报](https://cdrdv2-public.intel.com/817488/gaudi-3-ai-accelerator-hl-338-pcie-add-in-card-product-brief.pdf#page=2) · [Intel 技术日 HL-338](https://cdrdv2-public.intel.com/834416/Gaudi%203%20at%20ETT_9_15_24%20-%20Master%20version%209_15.pdf#page=7)"
       ]
     },
     {
@@ -1471,11 +2011,11 @@
       "cells": [
         "Qualcomm Cloud AI 100 Ultra",
         "已发布",
-        "4 SoC 整卡合计；每 SoC 内存分域",
+        "整卡 4 SoC，内存分域，PCIe 4.0 ×16，150 W",
         "128 GB LPDDR4X",
         "548",
         "870 TOPS INT8；FP16 288 TFLOPS（产品表）/ 290（SDK）",
-        "[Qualcomm 产品表](https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra) · [SDK 1.21](https://qualcomm.github.io/cloud-ai-sdk-pages/1.21/Getting-Started/Architecture/index.html)"
+        "[Qualcomm 产品表](https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra) · [SDK 1.21](https://qualcomm.github.io/cloud-ai-sdk-pages/1.21/Getting-Started/Architecture/index.html) · [SDK 跨卡切分](https://qualcomm.github.io/cloud-ai-sdk-pages/latest/Getting-Started/Features/model_sharding/index.html)"
       ]
     },
     {
@@ -1758,12 +2298,12 @@
       "section": "中国及其他独立加速器",
       "cells": [
         "HyperAccel Bertha 500",
-        "开发卡 / 演示；量产计划待兑现",
+        "2026 年 9 月初始投产，目标 2027 Q3 规模量产",
         "单板卡；250 W；PCIe 5 ×16；2/4 卡逐层 PP",
-        "128 GiB 开发卡；产品页 128 GB，最高 256 GB 目标",
+        "LPDDR5X，开发卡 128 GiB，产品表 128 GB／最高 256 GB",
         "546",
         "384 TFLOPS FP16；768 TFLOPS FP8",
-        "[HyperAccel 规格](https://hyperaccel.ai/ha_product/bertha-500/) · [SDK 0.0.6](https://docs.hyperaccel.ai/0.0.6/)"
+        "[HyperAccel 规格](https://hyperaccel.ai/ha_product/bertha-500/) · [SDK 0.0.6](https://docs.hyperaccel.ai/0.0.6/) · [12 月 28 日厂商公告](https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html)"
       ]
     },
     {
@@ -1987,11 +2527,11 @@
       "cells": [
         "Qualcomm Dragonfly AI200",
         "少量云端评估",
-        "单卡容量；414 TB/s 为 56 卡机架汇总",
+        "单卡 Kimi K2.5 演示，PCIe 6.0。56 卡柜的 414 TB/s 仅供总量对照",
         "768 GB LPDDR5X",
         "独立单卡物理口径待核",
         "绝对算力待核",
-        "[Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai200) · [2026-11-17 Cirrascale](https://www.cirrascale.com/press/qualcomm-and-cirrascale-ai-inference)"
+        "[Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai200) · [2026-11-17 Cirrascale](https://www.cirrascale.com/press/qualcomm-and-cirrascale-ai-inference) · [高通单卡演示](https://www.qualcomm.com/news/onq/2026/09/qualcomm-dragonfly-ai-infra-summit-2026)"
       ]
     },
     {
@@ -1999,11 +2539,143 @@
       "cells": [
         "Qualcomm Dragonfly AI250",
         "Gen1 硅片验证；计划 2027 H1 送样",
-        "HBC 133 TB/s 每卡有效值，不是 DRAM 物理带宽",
-        "厂商称 768 GB",
+        "HBC Gen 1，133 TB/s 为每卡有效带宽。2026 年验证用随机权重",
+        "768 GB／卡，56 卡柜标称 43 TB",
         "物理带宽待核",
         "绝对算力待核",
-        "[Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai250) · [2026-11-02 HBC 验证](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-validated-silicon-ai-inference)"
+        "[Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai250) · [2026-11-02 HBC 验证](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-validated-silicon-ai-inference) · [HBC 路线图](https://www.qualcomm.com/news/releases/2026/06/qualcomm-unveils-comprehensive-data-center-roadmap-for-the-agent)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "摩尔线程 MTT S6000",
+        "拟发布，客户技术对接阶段",
+        "云端大模型训练与推理旗舰 GPU",
+        "待核",
+        "待核",
+        "待核",
+        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "摩尔线程 MTT T1000",
+        "拟发布，客户技术对接阶段",
+        "数据中心推理 GPU，面向大语言模型、CV 与视频生成",
+        "待核",
+        "待核",
+        "待核",
+        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "摩尔线程 MTT S180",
+        "拟发布，客户技术对接阶段",
+        "个人智算与创作显卡",
+        "待核",
+        "待核",
+        "待核",
+        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "摩尔线程 MTT X500",
+        "拟发布，客户技术对接阶段",
+        "专业显卡，面向 CAD／CAE、BIM 与端侧推理",
+        "待核",
+        "待核",
+        "待核",
+        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "小鹏 图灵 AI 芯片",
+        "已量产上车，带宽待核",
+        "车载单芯片，2026 年 12 月披露重载域控合作",
+        "待核",
+        "外存带宽待核",
+        "750 TOPS（厂商有效算力，精度与稀疏未列）",
+        "[小鹏 12 月 28 日公告](https://www.xiaopeng.com/news/company_news/5635.html)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "Qualcomm Dragonfly AI300",
+        "计划 2028 年商业送样",
+        "HBC Gen 2，单跳机柜互联，UALink／ESUN 规划",
+        "路线图整柜 43 TB，单卡待核",
+        "每卡有效带宽目标为 AI200 的 54 倍，物理带宽待核",
+        "绝对算力待核",
+        "[AI300 产品页](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300) · [高通发布稿](https://www.qualcomm.com/news/releases/2026/06/qualcomm-unveils-comprehensive-data-center-roadmap-for-the-agent) · [投资者日第 13 页](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Investor-Day-2026_TPialis_Data-Center.pdf#page=13)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "SambaNova SN50",
+        "官方披露，带宽待核",
+        "单 RDU，2 TB/s 是以太网汇总，外存分层",
+        "64 GB HBM2E + 432 MB SRAM，DDR5 上限见口径说明",
+        "分层带宽待核",
+        "1600 TFLOPS BF16，3200 TFLOPS FP8（厂商峰值）",
+        "[RDU 规格](https://sambanova.ai/products/rdu-ai-chips) · [SN50 规格书](https://sambanova.ai/hubfs/SambaNova%20SN50%20RDU.pdf) · [Hot Chips 互联](https://sambanova.ai/blog/hot-chips-2026-dataflow-at-scale)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "AMD Instinct MI440X",
+        "官方披露，单卡待核",
+        "企业本地部署，厂商披露八 GPU 形态",
+        "单 GPU 容量待核",
+        "待核",
+        "单 GPU 峰值待核",
+        "[AMD CES 2026 发布稿](https://newsroom.amd.com/news/amd-and-its-partners-share-their-vision-for-ai-ev.html)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "AMD Instinct MI500 系列",
+        "官方路线图，2027 年",
+        "CDNA 6，路线图级别",
+        "HBM4E，容量待核",
+        "待核",
+        "绝对峰值待核",
+        "[AMD GPU 路线图](https://newsroom.amd.com/documents/2026/07/2a710b7d-c107-4639-8855-fa9366f83967.pdf#page=119) · [AMD 平台更新](https://newsroom.amd.com/news/aai-2026-full-stack-compute-agentic-ai/)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "AMD Instinct MI600 系列",
+        "官方路线图，2028 年",
+        "CDNA Next，规划用于 Helios 600",
+        "待核",
+        "待核",
+        "待核",
+        "[AMD GPU 路线图](https://newsroom.amd.com/documents/2026/07/2a710b7d-c107-4639-8855-fa9366f83967.pdf#page=119) · [Helios 600](https://newsroom.amd.com/news/aai-2026-full-stack-compute-agentic-ai/)"
+      ]
+    },
+    {
+      "section": "待核或低于双门槛",
+      "cells": [
+        "AMD Ryzen AI Max+ 388",
+        "低于门槛，其他引擎待核",
+        "单 SoC，按 256-bit 满宽计算",
+        "最高 128 GB LPDDR5X-8000",
+        "256（理论值）",
+        "50 TOPS NPU，整颗 118 TOPS 不计单引擎",
+        "[AMD 规格](https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-388.html)"
       ]
     },
     {
