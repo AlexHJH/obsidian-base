@@ -2,6 +2,8 @@
 
 本次公开来源扫描：**248 条规格记录**，其中 **192 条按各自计量范围满足双门槛**（含按披露或可追溯理论带宽入选的产品），3 条特殊 SRAM 架构，53 条待核或低于门槛。部分相同参数 SKU 合并展示，非全球穷举。
 
+**2027-01-02 复核**　更新摩尔线程四款已收录产品的发布会状态与容量线索。S180 的带宽和稠密 AI 峰值已披露，但厂商逐精度规格尚未核到，仍留待核区；本轮不增加记录数。
+
 **2026-12-29 更新**　比 12 月 27 日新增 56 条，45 条达到双门槛，11 条列入待核或低于门槛区。新增记录包括此前未收录的板卡、移动 GPU 和厂商路线图。摩尔线程公告列出的四款产品暂列待核。
 
 做本地推理选型时，先按单卡或单个内存域核对容量，再看指定精度的算力。例子见下方的 AX8860／AX8860P、MI250／MI250X 和 Gaudi 3 HL-338。高通 AI200 与 Intel D270 的公开演示和价格证据见 [[大模型推理性能与成本基线]]。
@@ -253,10 +255,10 @@
 | 沐曦 曦云 C500 | 待核 | 单卡；MetaXLink 不是显存带宽 | 64 GB 高带宽显存 | 官方产品页未量化 | 官方产品页未量化 | [沐曦 C500](https://www.metax-tech.com/prod.html?cid=107&id=21) |
 | Qualcomm Dragonfly AI200 | 少量云端评估 | 单卡 Kimi K2.5 演示，PCIe 6.0。56 卡柜的 414 TB/s 仅供总量对照 | 768 GB LPDDR5X | 独立单卡物理口径待核 | 绝对算力待核 | [Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai200) · [2026-11-17 Cirrascale](https://www.cirrascale.com/press/qualcomm-and-cirrascale-ai-inference) · [高通单卡演示](https://www.qualcomm.com/news/onq/2026/09/qualcomm-dragonfly-ai-infra-summit-2026) |
 | Qualcomm Dragonfly AI250 | Gen1 硅片验证；计划 2027 H1 送样 | HBC Gen 1，133 TB/s 为每卡有效带宽。2026 年验证用随机权重 | 768 GB／卡，56 卡柜标称 43 TB | 物理带宽待核 | 绝对算力待核 | [Qualcomm 规格](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai250) · [2026-11-02 HBC 验证](https://www.qualcomm.com/news/onq/2026/11/qualcomm-hbc-validated-silicon-ai-inference) · [HBC 路线图](https://www.qualcomm.com/news/releases/2026/06/qualcomm-unveils-comprehensive-data-center-roadmap-for-the-agent) |
-| 摩尔线程 MTT S6000 | 拟发布，客户技术对接阶段 | 云端大模型训练与推理旗舰 GPU | 待核 | 待核 | 待核 | [摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) |
-| 摩尔线程 MTT T1000 | 拟发布，客户技术对接阶段 | 数据中心推理 GPU，面向大语言模型、CV 与视频生成 | 待核 | 待核 | 待核 | [摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) |
-| 摩尔线程 MTT S180 | 拟发布，客户技术对接阶段 | 个人智算与创作显卡 | 待核 | 待核 | 待核 | [摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) |
-| 摩尔线程 MTT X500 | 拟发布，客户技术对接阶段 | 专业显卡，面向 CAD／CAE、BIM 与端侧推理 | 待核 | 待核 | 待核 | [摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) |
+| 摩尔线程 MTT S6000 | 12 月 29 日大会公布；交付待核 | 云端训练／解码旗舰 GPU；C256 为 256 GPU 整体 | 单卡待核 | 单卡待核 | 厂商称为 S5000 的 3 倍；绝对值待核 | [公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [中关村科学城大会回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html) |
+| 摩尔线程 MTT T1000 | 12 月 29 日大会公布；交付待核 | PCIe 推理卡；C32 单卡聚合通信带宽为 256 GB/s | 192 GB（现场报道） | 本地显存带宽待核 | 支持原生 FP4；单卡绝对值待核 | [公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [大会回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html) · [现场报道](https://m.ithome.com/html/1048915.htm) |
+| 摩尔线程 MTT S180 | 12 月 29 日大会公布；交付待核 | 单卡，多 die（现场报道），非单 die | 96 GB；类型未公布 | 920（发布会值） | 920 TFLOPS 稠密 AI；媒体称 FP4，待厂商逐精度确认 | [公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [大会回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html) · [媒体复核](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai) |
+| 摩尔线程 MTT X500 | 12 月 29 日大会公布；交付待核 | 专业显卡，面向 CAD／CAE、BIM 与端侧推理 | 192 GB（现场报道） | 待核，不沿用 S180 | 待核，不沿用 S180 | [公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [媒体复核](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai) |
 | 小鹏 图灵 AI 芯片 | 已量产上车，带宽待核 | 车载单芯片，2026 年 12 月披露重载域控合作 | 待核 | 外存带宽待核 | 750 TOPS（厂商有效算力，精度与稀疏未列） | [小鹏 12 月 28 日公告](https://www.xiaopeng.com/news/company_news/5635.html) |
 | Qualcomm Dragonfly AI300 | 计划 2028 年商业送样 | HBC Gen 2，单跳机柜互联，UALink／ESUN 规划 | 路线图整柜 43 TB，单卡待核 | 每卡有效带宽目标为 AI200 的 54 倍，物理带宽待核 | 绝对算力待核 | [AI300 产品页](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300) · [高通发布稿](https://www.qualcomm.com/news/releases/2026/06/qualcomm-unveils-comprehensive-data-center-roadmap-for-the-agent) · [投资者日第 13 页](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Investor-Day-2026_TPialis_Data-Center.pdf#page=13) |
 | SambaNova SN50 | 官方披露，带宽待核 | 单 RDU，2 TB/s 是以太网汇总，外存分层 | 64 GB HBM2E + 432 MB SRAM，DDR5 上限见口径说明 | 分层带宽待核 | 1600 TFLOPS BF16，3200 TFLOPS FP8（厂商峰值） | [RDU 规格](https://sambanova.ai/products/rdu-ai-chips) · [SN50 规格书](https://sambanova.ai/hubfs/SambaNova%20SN50%20RDU.pdf) · [Hot Chips 互联](https://sambanova.ai/blog/hot-chips-2026-dataflow-at-scale) |
@@ -291,6 +293,11 @@
 | 算能 SC5-3-H | 低于门槛；已发布 | 整卡；75 W；PCIe 3 ×8；已列 INT8 算力低于门槛 | 36 GB LPDDR4X | 192 | 52.8 TOPS INT8 | [算能 SC5 V1.0](https://sophon-file.sophon.cn/sophon-prod-s3/drive/21/11/19/10/%E6%99%BA%E7%AE%97%E5%8D%A1SC5%E7%B3%BB%E5%88%97%E4%BA%A7%E5%93%81%E5%BD%A9%E9%A1%B5_V1.0.pdf) |
 
 ## 本轮口径说明
+
+**2027 年 1 月 2 日复核**
+
+- [大会 12 月 30 日回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html)确认 S180 的 96 GB、920 GB/s 与 920 TFLOPS 稠密 AI；FP4 至 FP64 为支持范围，并未逐项定义峰值；[Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai)将该算力归为 FP4，尚未找到独立厂商规格表。报道所列 768-bit × 9.6 Gb/s ÷ 8 = 921.6 GB/s 与标称值一致，但不能仅凭速率断定 LPDDR 型号或跨 die 访问效率。
+- C32 的 28 PFLOPS、6 TB 与单卡 256 GB/s 通信带宽不是 T1000 本地显存带宽；C256 的整节点吞吐也不是 S6000 单卡实测。X500 的 192 GB 不充分证明其余规格等同于 S180。价格、供货、板级功耗与模型服务 P95 均未披露。
 
 **12 月 29 日复核**
 
