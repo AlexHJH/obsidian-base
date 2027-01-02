@@ -8,7 +8,7 @@ tags:
 - accelerators
 sources:
 - id: legacy
-  resource: https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md
+  resource: https://github.com/AlexHJH/obsidian-base/blob/eecb92b11d9c9e9aabcd3788b04c4ff8e4f695e9/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md
   title: chip-map/AI 芯片地图.md
 - id: ref-1
   resource: https://www.qualcomm.com/laptops/products
@@ -27,7 +27,7 @@ sources:
   title: 原笔记引用（迁移时未复核）
 generated:
   by: process:obsidian-okf-import
-  at: '2026-12-29T00:55:13+08:00'
+  at: '2027-01-02T10:07:31+08:00'
 x-kc-complements:
 - /wiki/concepts/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E6%80%A7%E8%83%BD%E4%B8%8E%E6%88%90%E6%9C%AC%E5%9F%BA%E7%BA%BF.md
 - /wiki/concepts/%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%B5%8B%E6%95%B0%E6%8D%AE%E6%BA%90.md
@@ -41,7 +41,7 @@ x-kc-complements:
 
 这是原库的结构化导读；原文保留，历史数字和主张未重新背书。
 
-- [打开原笔记](https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md)（Git 版本固定）
+- [打开原笔记](https://github.com/AlexHJH/obsidian-base/blob/eecb92b11d9c9e9aabcd3788b04c4ff8e4f695e9/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md)（Git 版本固定）
 - 所属专题：[AI 芯片与硅架构](../synthesis/accelerators.md)
 
 ## 原文内容

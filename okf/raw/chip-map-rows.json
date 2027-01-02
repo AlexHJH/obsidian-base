@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/AlexHJH/obsidian-base/blob/04c16e72809c6d21d5b09df69a3b453bc9c7c305/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
+  "source": "https://github.com/AlexHJH/obsidian-base/blob/eecb92b11d9c9e9aabcd3788b04c4ff8e4f695e9/chip-map/AI%20%E8%8A%AF%E7%89%87%E5%9C%B0%E5%9B%BE.md",
   "documentation": "第一列为记录名称；cells 保留原表各列 Markdown 和各自口径，不重算门槛。不同分组列定义可能不同。",
   "rows": [
     {
@@ -2550,48 +2550,48 @@
       "section": "待核或低于双门槛",
       "cells": [
         "摩尔线程 MTT S6000",
-        "拟发布，客户技术对接阶段",
-        "云端大模型训练与推理旗舰 GPU",
-        "待核",
-        "待核",
-        "待核",
-        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+        "12 月 29 日大会公布；交付待核",
+        "云端训练／解码旗舰 GPU；C256 为 256 GPU 整体",
+        "单卡待核",
+        "单卡待核",
+        "厂商称为 S5000 的 3 倍；绝对值待核",
+        "[公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [中关村科学城大会回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html)"
       ]
     },
     {
       "section": "待核或低于双门槛",
       "cells": [
         "摩尔线程 MTT T1000",
-        "拟发布，客户技术对接阶段",
-        "数据中心推理 GPU，面向大语言模型、CV 与视频生成",
-        "待核",
-        "待核",
-        "待核",
-        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+        "12 月 29 日大会公布；交付待核",
+        "PCIe 推理卡；C32 单卡聚合通信带宽为 256 GB/s",
+        "192 GB（现场报道）",
+        "本地显存带宽待核",
+        "支持原生 FP4；单卡绝对值待核",
+        "[公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [大会回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html) · [现场报道](https://m.ithome.com/html/1048915.htm)"
       ]
     },
     {
       "section": "待核或低于双门槛",
       "cells": [
         "摩尔线程 MTT S180",
-        "拟发布，客户技术对接阶段",
-        "个人智算与创作显卡",
-        "待核",
-        "待核",
-        "待核",
-        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+        "12 月 29 日大会公布；交付待核",
+        "单卡，多 die（现场报道），非单 die",
+        "96 GB；类型未公布",
+        "920（发布会值）",
+        "920 TFLOPS 稠密 AI；媒体称 FP4，待厂商逐精度确认",
+        "[公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [大会回顾](https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202612/t20261230_270932.html) · [媒体复核](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai)"
       ]
     },
     {
       "section": "待核或低于双门槛",
       "cells": [
         "摩尔线程 MTT X500",
-        "拟发布，客户技术对接阶段",
+        "12 月 29 日大会公布；交付待核",
         "专业显卡，面向 CAD／CAE、BIM 与端侧推理",
-        "待核",
-        "待核",
-        "待核",
-        "[摩尔线程 2026-048 公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF)"
+        "192 GB（现场报道）",
+        "待核，不沿用 S180",
+        "待核，不沿用 S180",
+        "[公司公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF) · [媒体复核](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai)"
       ]
     },
     {
